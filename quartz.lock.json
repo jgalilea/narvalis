@@ -8,6 +8,18 @@
       "resolved": "https://registry.npmjs.org/@quartz-community/obsidian-plugin-excalidraw/-/obsidian-plugin-excalidraw-1.2.0.tgz",
       "installedAt": "2026-12-09T11:02:55.893Z"
     },
+    "narvalis-ficha": {
+      "source": "./plugins/narvalis-ficha",
+      "resolved": "/repo/plugins/narvalis-ficha",
+      "commit": "local",
+      "installedAt": "2026-12-09T15:25:10.975Z"
+    },
+    "narvalis-problemas": {
+      "source": "./plugins/narvalis-problemas",
+      "resolved": "/repo/plugins/narvalis-problemas",
+      "commit": "local",
+      "installedAt": "2026-12-09T15:25:11.570Z"
+    },
     "narvalis-ui": {
       "source": "./plugins/narvalis-ui",
       "resolved": "/repo/plugins/narvalis-ui",

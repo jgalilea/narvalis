@@ -1,0 +1,31 @@
+{
+  "name": "narvalis-problemas",
+  "version": "0.1.0",
+  "description": "Bloque «Problemas» (vigente e inminente) de Narvalis, generado desde el frontmatter.",
+  "type": "module",
+  "private": true,
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "import": "./dist/index.js" },
+    "./components": { "import": "./dist/components/index.js" },
+    "./package.json": "./package.json"
+  },
+  "quartz": {
+    "name": "narvalis-problemas",
+    "displayName": "Narvalis: problemas",
+    "category": "component",
+    "quartzVersion": ">=5.0.0",
+    "defaultEnabled": true,
+    "defaultOptions": {},
+    "components": {
+      "NarvalisProblemas": {
+        "displayName": "Problemas",
+        "description": "Problema vigente e inminente de la nota, como dos tarjetas al final.",
+        "defaultPosition": "afterBody",
+        "defaultPriority": 5
+      }
+    }
+  }
+}

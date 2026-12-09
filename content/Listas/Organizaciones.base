@@ -1,0 +1,31 @@
+filters:
+  and:
+    - tipo == "organización"
+    - not:
+        - file.inFolder("90_Sistema")
+properties:
+  file.name:
+    displayName: Organización
+  clase:
+    displayName: Clase
+  region:
+    displayName: Región
+  religion:
+    displayName: Religión
+  fundacion:
+    displayName: Fundada (A.F.)
+  description:
+    displayName: Qué es
+views:
+  - type: table
+    name: Organizaciones
+    order:
+      - file.name
+      - clase
+      - region
+      - religion
+      - fundacion
+      - description
+    sort:
+      - property: file.name
+        direction: ASC

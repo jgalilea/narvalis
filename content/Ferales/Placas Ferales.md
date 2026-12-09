@@ -1,10 +1,11 @@
 ---
+tipo: "objeto"
+description: "La sustancia que cubre a ciertos Ferales de tierra: no es metal, pero lo sustituye en las mejores armas y armaduras."
 aliases:
-  - Placa Feral
-estado: pendiente de revisión
+  - "Placa Feral"
+clase: "Material"
+estado: "borrador"
 ---
-> [!warning] Pendiente de revisión
-> Nombre y propiedades provisionales: solo se ha fijado que no es metal, que ejerce como tal y que es escaso y valioso.
 
 Son las placas que cubren el cuerpo de ciertos [[Ferales de Tierra]]. No son metal, pero ejercen como tal: se trabajan y se usan para fabricar armas y armaduras, y es su principal aplicación.
 

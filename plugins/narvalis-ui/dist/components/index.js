@@ -67,8 +67,51 @@ if (!window.__narvalisPaneles) {
   })
 }
 
-document.addEventListener("nav", preparar)
+// Índice del mundo: pulsar el nombre de una carpeta que tiene nota propia
+// (Notia/Notia.md, Ferales/Ferales.md…) abre esa nota; si no la tiene
+// (Atlas, Introducción…), solo se pliega o despliega. La flecha siempre pliega.
+let notasCarpeta = null
+async function cargarNotasCarpeta() {
+  if (notasCarpeta) return notasCarpeta
+  const datos = await fetchData
+  const contenido = datos.content || datos
+  notasCarpeta = new Set(
+    Object.entries(contenido)
+      .filter(([slug, e]) => slug.endsWith("/index") && e.filePath && e.filePath !== "index.md" && !e.filePath.endsWith("/index.md"))
+      .map(([slug]) => slug),
+  )
+  return notasCarpeta
+}
+if (!window.__narvalisCarpetas) {
+  window.__narvalisCarpetas = true
+  document.addEventListener("click", async (e) => {
+    const fila = e.target.closest?.(".explorer .folder-container")
+    if (!fila || e.target.closest(".folder-icon") || e.ctrlKey || e.metaKey || e.shiftKey) return
+    const slug = fila.dataset.folderpath
+    if (!slug || !notasCarpeta?.has(slug)) return
+    e.preventDefault()
+    e.stopPropagation()
+    const url = new URL((document.body.dataset.basepath || "") + "/" + slug.replace(/index$/, ""), location.origin)
+    if (window.spaNavigate) window.spaNavigate(url)
+    else location.href = url.href
+  }, true)
+}
+
+// Tablas generadas (bases): el plugin solo trae textos en inglés.
+function traducirBases() {
+  for (const el of document.querySelectorAll(".bases-view-meta")) {
+    const m = el.textContent.match(/^Showing (\\d+) of (\\d+) entries$/)
+    if (m) el.textContent = m[1] === m[2] ? m[2] + (m[2] === "1" ? " entrada" : " entradas") : m[1] + " de " + m[2] + " entradas"
+  }
+  for (const el of document.querySelectorAll(".bases-table-group-label")) {
+    if (el.textContent.trim() === "None") el.textContent = "Sin valor"
+  }
+}
+
+document.addEventListener("nav", () => { preparar(); traducirBases(); cargarNotasCarpeta() })
 preparar()
+traducirBases()
+cargarNotasCarpeta()
 `
 
 const css = `

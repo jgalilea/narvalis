@@ -1,0 +1,35 @@
+filters:
+  and:
+    - or:
+        - tipo == "lugar"
+        - tipo == "asentamiento"
+    - not:
+        - file.inFolder("90_Sistema")
+properties:
+  file.name:
+    displayName: Lugar
+  tipo:
+    displayName: Tipo
+  region:
+    displayName: Región
+  continente:
+    displayName: Continente
+  clase:
+    displayName: Clase
+  description:
+    displayName: Qué es
+views:
+  - type: table
+    name: Lugares y asentamientos
+    groupBy:
+      property: continente
+      direction: ASC
+    order:
+      - file.name
+      - tipo
+      - region
+      - clase
+      - description
+    sort:
+      - property: file.name
+        direction: ASC

@@ -1,0 +1,28 @@
+filters:
+  and:
+    - tipo == "personaje"
+    - not:
+        - file.inFolder("90_Sistema")
+properties:
+  file.name:
+    displayName: Personaje
+  region:
+    displayName: Región
+  oficio:
+    displayName: Oficio
+  vinculo:
+    displayName: Vínculo
+  description:
+    displayName: Quién es
+views:
+  - type: table
+    name: Personajes
+    order:
+      - file.name
+      - region
+      - oficio
+      - vinculo
+      - description
+    sort:
+      - property: file.name
+        direction: ASC

@@ -1,12 +1,12 @@
 ---
+tipo: "concepto"
+description: "Qué Ferales abundan en cada continente y por qué, según el entorno y la postura de cada sociedad."
 aliases:
-  - Distribución de Ferales
-estado: pendiente de revisión
+  - "Distribución de Ferales"
+estado: "borrador"
 ---
-> [!warning] Pendiente de revisión
-> Base lógica propuesta a partir del mapa, el clima y la sociedad de cada continente. Ajústala durante el juego.
 
-Los [[Feral|Ferales]] están por todo el mundo, pero no en todas partes por igual. Dos reglas generales:
+Los [[Ferales]] están por todo el mundo, pero no en todas partes por igual. Dos reglas generales:
 - **El entorno marca el tipo.** Los Ferales de [[Ferales de Fuego|fuego]] viven donde hay volcanes y calor, los de [[Ferales de Agua|agua]] en mares y ríos, los de [[Ferales de Tierra|tierra]] en montañas y minas, los de [[Ferales de Viento|viento]] en desiertos, costas y llanuras abiertas, y los [[Ferales Físicos|físicos]] en sabanas, bosques y llanuras.
 - **La sociedad marca la cantidad y la actitud.** Donde hay mucha gente o mucho rechazo, los Ferales se han cazado y escasean. Donde son útiles o venerados, se tolera o se favorece su presencia.
 

@@ -1,0 +1,32 @@
+filters:
+  and:
+    - or:
+        - tipo == "conflicto"
+        - tipo == "suceso"
+    - not:
+        - file.inFolder("90_Sistema")
+formulas:
+  anio: 'if(inicio, inicio, note.anio)'
+properties:
+  file.name:
+    displayName: Nombre
+  tipo:
+    displayName: Tipo
+  formula.anio:
+    displayName: Año (A.F.)
+  situacion:
+    displayName: Situación
+  description:
+    displayName: Qué es
+views:
+  - type: table
+    name: Conflictos y sucesos
+    order:
+      - file.name
+      - tipo
+      - formula.anio
+      - situacion
+      - description
+    sort:
+      - property: formula.anio
+        direction: ASC

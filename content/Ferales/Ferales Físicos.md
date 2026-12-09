@@ -1,9 +1,12 @@
 ---
+tipo: "concepto"
+description: "Ferales de fuerza, tamaño, velocidad o sentidos extraordinarios: la mano de obra del mundo."
 aliases:
-  - Feral Físico
-  - Ferales físicos
+  - "Feral Físico"
+  - "Ferales físicos"
 ---
-Son [[Feral|Ferales]] especializados en una cualidad física: fuerza descomunal, velocidad, olfato, oído, resistencia... Generalmente son de gran tamaño.
+
+Son [[Ferales]] especializados en una cualidad física: fuerza descomunal, velocidad, olfato, oído, resistencia... Generalmente son de gran tamaño.
 
 Es la categoría más útil para el trabajo duro: construcción, transporte de mercancías y combate. Hacen el trabajo que antes hacían las grúas, los carros o los arietes de la [[Mecánica Antigua]].
 

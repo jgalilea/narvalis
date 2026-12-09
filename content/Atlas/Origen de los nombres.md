@@ -1,6 +1,9 @@
 ---
-estado: aprobado
+tipo: "guía"
+description: "De qué lengua real sale cada nombre de continente, región y poder, qué significa y cuán seguro es."
+estado: "borrador"
 ---
+
 > [!info] Origen de los nombres
 > Nombres aprobados de los 6 continentes y sus 48 regiones. La columna «Nombre en el mapa» es la equivalencia con los nombres que aún aparecen en el mapa; se borrará cuando el mapa se actualice. Cada nombre sale de la lengua real de la región. Las formas marcadas ⚠ siguen pendientes de revisión lingüística.
 >

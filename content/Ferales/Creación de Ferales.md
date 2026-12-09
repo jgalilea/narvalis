@@ -1,9 +1,12 @@
 ---
+tipo: "guía"
+description: "Tablas para crear Ferales al vuelo: tamaño, forma, temperamento, rareza y poder."
 aliases:
-  - Tablas de Ferales
-  - Generador de Ferales
+  - "Tablas de Ferales"
+  - "Generador de Ferales"
 ---
-Los [[Feral|Ferales]] no se catalogan uno a uno: se crean al vuelo. Tira (o elige) un resultado en cada tabla y combina. No hay reglas de ningún sistema: son solo ideas para dar forma al Feral. Los [[Ferales de Leyenda]] no se generan con estas tablas, cada uno es único.
+
+Los [[Ferales]] no se catalogan uno a uno: se crean al vuelo. Tira (o elige) un resultado en cada tabla y combina. No hay reglas de ningún sistema: son solo ideas para dar forma al Feral. Los [[Ferales de Leyenda]] no se generan con estas tablas, cada uno es único.
 
 Si un resultado no encaja, repite o elige a tu gusto.
 

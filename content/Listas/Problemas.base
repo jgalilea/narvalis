@@ -1,0 +1,33 @@
+filters:
+  and:
+    - file.hasProperty("problema_vigente")
+    - not:
+        - file.inFolder("90_Sistema")
+properties:
+  file.name:
+    displayName: Dónde
+  tipo:
+    displayName: Tipo
+  problema_vigente:
+    displayName: Problema vigente
+  problema_vigente_texto:
+    displayName: Qué pasa
+  problema_inminente:
+    displayName: Problema inminente
+  problema_inminente_texto:
+    displayName: Qué amenaza
+views:
+  - type: table
+    name: Problemas de Narvalis
+    groupBy:
+      property: tipo
+      direction: ASC
+    order:
+      - file.name
+      - problema_vigente
+      - problema_vigente_texto
+      - problema_inminente
+      - problema_inminente_texto
+    sort:
+      - property: file.name
+        direction: ASC

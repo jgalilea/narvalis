@@ -1,3 +1,8 @@
+---
+tipo: "guía"
+description: "El mapamundi de Narvalis con sus seis continentes y 48 regiones, en versión original y de fantasía."
+---
+
 ![Mapamundi de Narvalis](https://www.dropbox.com/scl/fi/j5kbrgiuzwigcvtnbtwz0/Narvalis_Mapa.jpg?rlkey=szxifbmvrs5r8kiqthbrir9tk&st=5zyww6zu&dl=1)
 
 Mapa con continentes y regiones

@@ -296,3 +296,65 @@ footer {
     color: var(--secondary);
   }
 }
+
+// ---------- Secretos para el director ----------
+// > [!secreto]- Para el director  (plegado; solo lo imprescindible)
+.callout[data-callout="secreto"] {
+  --color: #6d5a8a;
+  --border: #6d5a8a44;
+  --bg: #6d5a8a10;
+  // candado
+  --callout-icon: url('data:image/svg+xml; utf8, <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>');
+}
+
+:root[saved-theme="dark"] .callout[data-callout="secreto"] {
+  --color: #b7a3d6;
+  --border: #b7a3d644;
+  --bg: #b7a3d612;
+}
+
+// Las páginas de carpeta (continentes, regiones) ya muestran su contenido
+// en la ficha y en las tablas generadas: la lista de la carpeta queda debajo,
+// más discreta.
+.page-listing {
+  margin-top: 2.5rem;
+  font-size: 0.95rem;
+}
+
+// ---------- Tablas generadas (bases) ----------
+.bases-table {
+  font-size: 0.95rem;
+
+  th,
+  td {
+    line-height: 1.4;
+    vertical-align: top;
+    padding: 0.45rem 0.6rem;
+  }
+
+  td:first-child {
+    font-weight: 600;
+  }
+
+  .bases-text {
+    line-height: inherit;
+  }
+}
+
+.bases-view-meta {
+  font-size: 0.82rem;
+  color: var(--gray);
+  margin-bottom: 0.3rem;
+}
+
+.bases-table-group-header {
+  font-family: var(--headerFont);
+}
+
+// En continentes, regiones y religiones la ficha y las tablas generadas ya
+// listan lo que contiene la carpeta: no se repite la lista de la carpeta.
+body:has(.ficha--continente) .page-listing,
+body:has(.ficha--región) .page-listing,
+body:has(.ficha--religión) .page-listing {
+  display: none;
+}

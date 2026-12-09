@@ -1,0 +1,21 @@
+filters:
+  and:
+    - or:
+        - tipo == "término"
+        - tipo == "concepto"
+    - not:
+        - file.inFolder("90_Sistema")
+properties:
+  file.name:
+    displayName: Término
+  description:
+    displayName: Qué es
+views:
+  - type: table
+    name: Glosario
+    order:
+      - file.name
+      - description
+    sort:
+      - property: file.name
+        direction: ASC

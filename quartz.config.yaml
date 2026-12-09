@@ -14,6 +14,7 @@ configuration:
     - 00_private
     - CLAUDE.md
     - "**/_*"
+    - Plantillas
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
@@ -277,7 +278,7 @@ plugins:
     options: {}
     order: 50
   - source: "@quartz-community/note-properties"
-    enabled: true
+    enabled: false
     options:
       includeAll: false
       includedProperties:
@@ -305,6 +306,20 @@ plugins:
     layout:
       position: right
       priority: 100
+  - source: ./plugins/narvalis-ficha
+    enabled: true
+    options: {}
+    order: 50
+    layout:
+      position: beforeBody
+      priority: 25
+  - source: ./plugins/narvalis-problemas
+    enabled: true
+    options: {}
+    order: 50
+    layout:
+      position: afterBody
+      priority: 5
 layout:
   sidebars:
     left: scroll

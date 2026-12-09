@@ -1,0 +1,24 @@
+filters:
+  and:
+    - file.hasProperty("tipo")
+    - not:
+        - file.inFolder("90_Sistema")
+properties:
+  file.name:
+    displayName: Nota
+  tipo:
+    displayName: Tipo
+  description:
+    displayName: Qué es
+views:
+  - type: table
+    name: Todas las notas
+    groupBy:
+      property: tipo
+      direction: ASC
+    order:
+      - file.name
+      - description
+    sort:
+      - property: file.name
+        direction: ASC
