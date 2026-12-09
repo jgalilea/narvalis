@@ -1,0 +1,31 @@
+{
+  "name": "narvalis-ui",
+  "version": "0.1.0",
+  "description": "Ajustes de interfaz de la wiki de Narvalis: paneles laterales plegables que recuerdan su estado.",
+  "type": "module",
+  "private": true,
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "import": "./dist/index.js" },
+    "./components": { "import": "./dist/components/index.js" },
+    "./package.json": "./package.json"
+  },
+  "quartz": {
+    "name": "narvalis-ui",
+    "displayName": "Narvalis UI",
+    "category": "component",
+    "quartzVersion": ">=5.0.0",
+    "defaultEnabled": true,
+    "defaultOptions": {},
+    "components": {
+      "PanelesPlegables": {
+        "displayName": "Paneles plegables",
+        "description": "Permite plegar el grafo y los retroenlaces; el estado se guarda en el navegador.",
+        "defaultPosition": "right",
+        "defaultPriority": 100
+      }
+    }
+  }
+}

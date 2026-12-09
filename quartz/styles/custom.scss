@@ -1,3 +1,298 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+// ============================================================
+// Narvalis: estilo de la wiki
+// Moderno y limpio, con acentos de sangre seca/brasa y bronce/oro.
+// Los colores y fuentes base están en quartz.config.yaml (theme);
+// aquí solo se ajustan detalles.
+// ============================================================
+
+:root {
+  // Respaldo del sistema para letras que estas fuentes no tienen (Ƙ de Ƙasar Rini)
+  --bodyFont: "Alegreya Sans", system-ui, sans-serif;
+  --headerFont: "Literata", Georgia, serif;
+  --rule: color-mix(in srgb, var(--tertiary) 40%, transparent);
+  --label: color-mix(in srgb, var(--darkgray) 70%, var(--light));
+}
+
+// Alegreya Sans es pequeña de ojo: se sube el cuerpo
+article,
+.popover-inner {
+  font-size: 1.14rem;
+  line-height: 1.6;
+}
+
+// ---------- Título del sitio ----------
+.page-title {
+  font-family: var(--headerFont);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  font-size: 1.9rem;
+
+  a {
+    color: var(--dark);
+  }
+  // punto de color tras el nombre
+  a::after {
+    content: ".";
+    color: var(--secondary);
+  }
+}
+
+// ---------- Encabezados ----------
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--headerFont);
+  letter-spacing: -0.01em;
+  color: var(--dark);
+}
+
+h1.article-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+  padding-bottom: 0.7rem;
+  // barra corta de acento bajo el título
+  background: linear-gradient(var(--secondary), var(--secondary)) left bottom / 3.5rem 3px no-repeat;
+}
+
+article h2 {
+  font-weight: 600;
+  margin-top: 2.2rem;
+}
+
+// Portada: la nota ya empieza con «# Narvalis»; no repetir el título
+body[data-slug="index"] article h1[data-heading] {
+  display: none;
+}
+
+// ---------- Enlaces ----------
+a.internal {
+  background-color: transparent;
+  color: var(--secondary);
+  font-weight: 600;
+  padding: 0;
+  border-radius: 0;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+
+a.internal.broken {
+  color: var(--gray);
+  font-weight: 400;
+  text-decoration: underline dotted;
+  opacity: 0.85;
+}
+
+// ---------- Paneles laterales: etiquetas pequeñas en mayúsculas ----------
+.toc-header h3,
+.backlinks h3,
+.graph h3,
+.recent-notes h3,
+button.explorer-toggle h2,
+.explorer h2 {
+  font-family: var(--bodyFont);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--label);
+}
+
+.explorer .folder-title {
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.explorer li > a,
+.explorer .nav-file-title-content {
+  font-size: 0.98rem;
+}
+
+// ---------- Tabla de contenidos: más grande y con más alto ----------
+// Barra izquierda en modo «scroll»: el índice del mundo se ve entero y la
+// barra se desplaza. Barra derecha en modo «fit» (una pantalla de alto):
+// - la tabla de contenidos se ve entera (solo si pasa del 60 % de la
+//   pantalla tiene scroll propio);
+// - los retroenlaces se quedan con el espacio que sobra y hacen scroll;
+// - «Vista gráfica» queda siempre visible abajo.
+@media #{$desktop} {
+  .sidebar.right {
+    & > .toc {
+      flex: 0 0 auto;
+
+      ul.toc-content.overflow {
+        max-height: 60vh;
+        overflow-y: auto;
+      }
+    }
+
+    & > .backlinks {
+      flex: 0 1 auto;
+      min-height: 6rem;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+
+      & > ul.overflow {
+        flex: 0 1 auto;
+        min-height: 0;
+        max-height: none;
+        overflow-y: auto;
+      }
+    }
+
+    & > .backlinks.panel-plegado {
+      flex: 0 0 auto;
+      min-height: 0;
+    }
+
+    & > .graph {
+      flex: 0 0 auto;
+    }
+  }
+}
+
+// Flechas de plegado de retroenlaces y grafo: mismo color que la de la tabla
+h3[data-plegable] > svg.fold {
+  color: var(--dark);
+}
+
+.toc {
+  ul.toc-content.overflow {
+
+    li > a {
+      font-size: 1rem;
+      line-height: 1.35;
+      font-weight: 400;
+      color: var(--darkgray);
+      opacity: 0.8;
+
+      &.in-view {
+        opacity: 1;
+        color: var(--secondary);
+        font-weight: 600;
+      }
+    }
+  }
+}
+
+// Retroenlaces: más discretos que la tabla de contenidos
+.backlinks {
+  ul li a {
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+}
+
+// ---------- Migas de pan ----------
+.breadcrumb-container {
+  font-size: 0.9rem;
+
+  .breadcrumb-element a {
+    font-weight: 500;
+  }
+}
+
+// ---------- Últimos cambios (portada): lista compacta ----------
+.recent-notes {
+  .recent-ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.4rem 1.5rem;
+
+    @media #{$mobile} {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .recent-li {
+    margin: 0;
+
+    .section {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      padding: 0.35rem 0 0.35rem 0.7rem;
+      border-left: 2px solid var(--lightgray);
+    }
+
+    h3 {
+      font-family: var(--bodyFont);
+      font-size: 1.02rem;
+      font-weight: 600;
+      text-transform: none;
+      letter-spacing: 0;
+      margin: 0;
+    }
+
+    .meta {
+      font-size: 0.82rem;
+      margin: 0;
+      opacity: 0.8;
+    }
+  }
+}
+
+// ---------- Tablas (regiones y continentes usan muchas) ----------
+article table {
+  border-collapse: collapse;
+  font-size: 1rem;
+  line-height: 1.4;
+
+  th {
+    text-align: left;
+    font-weight: 700;
+    border-bottom: 2px solid var(--secondary);
+  }
+
+  td,
+  th {
+    padding: 0.4rem 0.75rem;
+  }
+
+  tr:not(:last-child) td {
+    border-bottom: 1px solid var(--lightgray);
+  }
+}
+
+// ---------- Citas y callouts ----------
+blockquote:not(.callout) {
+  border-left: 3px solid var(--tertiary);
+  color: var(--darkgray);
+}
+
+.callout {
+  border-radius: 8px;
+  border: 1px solid color-mix(in srgb, var(--callout-color, var(--tertiary)) 30%, transparent);
+  border-left-width: 4px;
+
+  .callout-title {
+    font-weight: 700;
+  }
+}
+
+// ---------- Búsqueda ----------
+.search > .search-button {
+  border: 1px solid var(--lightgray);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--lightgray) 35%, var(--light));
+}
+
+// ---------- Pie de página ----------
+footer {
+  border-top: 1px solid var(--lightgray);
+  padding-top: 1rem;
+  font-size: 0.92rem;
+  color: var(--gray);
+
+  a {
+    color: var(--secondary);
+  }
+}

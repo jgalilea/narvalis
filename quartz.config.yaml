@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
   pageTitle: Narvalis
-  pageTitleSuffix: ""
+  pageTitleSuffix: " · Narvalis"
   enableSPA: true
   enablePopovers: true
   analytics: null
@@ -18,32 +18,33 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
+      header: Literata
+      body: Alegreya Sans
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#727272"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#587971"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#f8f5ef"
+        lightgray: "#e4ddd0"
+        gray: "#8a8173"
+        darkgray: "#38332c"
+        dark: "#1c1915"
+        secondary: "#9b2f1f"
+        tertiary: "#b07428"
+        highlight: rgba(155, 47, 31, 0.07)
+        textHighlight: "#e2b84a66"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#7f7f7f"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
+        light: "#131316"
+        lightgray: "#2b2a2f"
+        gray: "#8b8794"
+        darkgray: "#d9d5cd"
+        dark: "#f3efe7"
+        secondary: "#e8825a"
+        tertiary: "#d4aa55"
+        highlight: rgba(232, 130, 90, 0.10)
+        textHighlight: "#b8862b66"
   links:
     markdownLinkResolution: shortest
+    openLinksInNewTab: true
   contentIndex:
     enableSiteMap: true
     enableRSS: true
@@ -90,7 +91,7 @@ plugins:
     order: 50
     layout:
       position: right
-      priority: 30
+      priority: 10
   - source: "@quartz-community/description"
     enabled: true
     order: 70
@@ -109,7 +110,7 @@ plugins:
     enabled: false
     order: 92
   - source: "@quartz-themes/core"
-    enabled: true
+    enabled: false
     options:
       theme: default
       mode: both
@@ -146,7 +147,7 @@ plugins:
   - source: "@quartz-community/og-image"
     enabled: true
   - source: "@quartz-community/cname"
-    enabled: true
+    enabled: false
   - source: "@quartz-community/canvas-page"
     enabled: true
   - source: "@quartz-community/content-page"
@@ -157,6 +158,11 @@ plugins:
     enabled: true
   - source: "@quartz-community/explorer"
     enabled: true
+    options:
+      title: Índice del mundo
+      folderClickBehavior: collapse
+      folderDefaultState: collapsed
+      useSavedState: true
     layout:
       position: left
       priority: 50
@@ -164,7 +170,7 @@ plugins:
     enabled: true
     layout:
       position: right
-      priority: 10
+      priority: 60
   - source: "@quartz-community/search"
     enabled: true
     layout:
@@ -177,7 +183,7 @@ plugins:
     enabled: true
     layout:
       position: right
-      priority: 50
+      priority: 30
   - source: "@quartz-community/article-title"
     enabled: true
     layout:
@@ -185,6 +191,9 @@ plugins:
       priority: 10
   - source: "@quartz-community/content-meta"
     enabled: true
+    options:
+      showReadingTime: false
+      showComma: true
     layout:
       position: beforeBody
       priority: 20
@@ -212,6 +221,11 @@ plugins:
       group: toolbar
   - source: "@quartz-community/breadcrumbs"
     enabled: true
+    options:
+      spacerSymbol: "›"
+      rootName: Narvalis
+      resolveFrontmatterTitle: true
+      showCurrentPage: true
     layout:
       position: beforeBody
       priority: 5
@@ -227,14 +241,29 @@ plugins:
   - source: "@quartz-community/footer"
     enabled: true
     options:
-      links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+      links: {}
+      message: 'Narvalis © jgalilea · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es"
+        target="_blank" rel="noopener">CC BY 4.0</a>: úsalo y adáptalo citando la fuente · <a
+        href="https://github.com/jgalilea/narvalis" target="_blank" rel="noopener">Código de la wiki</a><br>Otras
+        herramientas de rol del autor: <a href="https://jgalilea.github.io/solo-compass/" target="_blank"
+        rel="noopener">Solo Compass</a> · <a href="https://jgalilea.github.io/globe-map-editor/" target="_blank"
+        rel="noopener">Globe Map Editor</a> · <a href="https://minifoldrpg.com/es/" target="_blank"
+        rel="noopener">Minifold RPG</a>'
     layout:
       position: footer
       priority: 50
   - source: "@quartz-community/recent-notes"
-    enabled: false
+    enabled: true
+    options:
+      title: Últimos cambios en el mundo
+      limit: 9
+      showTags: false
+      hideTagPages: true
+      hideFolderPages: true
+    layout:
+      position: afterBody
+      priority: 50
+      condition: is-index
   - source: "@quartz-community/spacer"
     enabled: true
     options: {}
@@ -269,7 +298,17 @@ plugins:
       darkMode: auto
       exportPadding: 20
     order: 50
+  - source: ./plugins/narvalis-ui
+    enabled: true
+    options: {}
+    order: 50
+    layout:
+      position: right
+      priority: 100
 layout:
+  sidebars:
+    left: scroll
+    right: fit
   groups:
     toolbar:
       priority: 35

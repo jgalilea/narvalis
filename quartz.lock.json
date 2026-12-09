@@ -7,6 +7,12 @@
       "integrity": "sha512-aE/0HOwraOE4QVNPeNcQtXL/KX+PScafRnLmnFz/JyXK2GlddOp8J8X9Ypd63eUdThhqv+QghGeuC1RwOzuQlw==",
       "resolved": "https://registry.npmjs.org/@quartz-community/obsidian-plugin-excalidraw/-/obsidian-plugin-excalidraw-1.2.0.tgz",
       "installedAt": "2026-12-09T11:02:55.893Z"
+    },
+    "narvalis-ui": {
+      "source": "./plugins/narvalis-ui",
+      "resolved": "/repo/plugins/narvalis-ui",
+      "commit": "local",
+      "installedAt": "2026-12-09T12:21:55.232Z"
     }
   }
 }

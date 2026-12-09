@@ -1,17 +1,10 @@
-# Quartz v5
+# Narvalis
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+Wiki del setting de rol **Narvalis**: un mundo de fantasía medieval, oscuro y de coste alto pero aventurero, en el que hace más de quinientos años aparecieron los Ferales, criaturas que sustituyeron a la tecnología. Agnóstico de sistema y pensado para jugar con Fate.
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
+**Léela aquí:** https://jgalilea.github.io/narvalis/
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+## Licencia
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
-
-## Sponsors
-
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+- **Contenido del setting** (`content/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Úsalo y adáptalo citando «Narvalis, de jgalilea». Detalles en [LICENSE-CONTENIDO.md](LICENSE-CONTENIDO.md).
+- **Código de la web**: [Quartz](https://quartz.jzhao.xyz/), licencia MIT ([LICENSE.txt](LICENSE.txt)).
