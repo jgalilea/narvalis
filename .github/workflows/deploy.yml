@@ -44,7 +44,9 @@ jobs:
       - name: Fix local plugin paths
         # quartz.lock.json guarda la ruta absoluta del ordenador del autor para
         # los plugins locales (plugins/*); aquí se apunta a la copia del repo.
-        run: sed -i -E "s#\"resolved\": \"[^\"]*/plugins/([^\"]+)\"#\"resolved\": \"$GITHUB_WORKSPACE/plugins/\1\"#" quartz.lock.json
+        run: |
+          sed -i -E "s#\"resolved\": \"[^\"]*/plugins/([^\"]+)\"#\"resolved\": \"$GITHUB_WORKSPACE/plugins/\1\"#" quartz.lock.json
+          grep -n '"resolved": ".*/plugins/' quartz.lock.json
       - name: Install Quartz plugins
         run: npx quartz plugin install
       - name: Build Quartz
