@@ -3,12 +3,17 @@ tipo: "región"
 description: "Pequeñas bandas de cazadores del hielo con tabúes de caza estrictos. Chamanes-vinculadores itinerantes y comercio de marfil de morsa."
 continente: "[[Pohjola]]"
 idioma_real: "Nganasano"
+clima: "Costa ártica con hielo al norte, tundra e islas más templadas al sur"
+recursos: "Morsa y foca (marfil), pesca, renos"
 poblacion: 350000
 gobierno: "Clanes y asambleas"
 postura: "Ferales (espiritual)"
 desarrollo: "Bajo"
 ferales:
   - "Agua (hielo)"
+religion:
+  - "Chamanismo de caza"
+capital: "[[Ngoamu]]"
 problema_vigente: "El hielo marino retrocede"
 problema_vigente_texto: "Los cazadores de morsa tienen menos meses de caza y menos marfil; las bandas empiezan a pelear por los pasos de hielo."
 problema_inminente: "Cazadores del sur reclaman la costa"
@@ -32,9 +37,6 @@ Los Ferales de hielo son aliados de caza: marcan los agujeros de respiración de
 - Cada cazador lleva un colmillo de morsa tallado con su historia, que se entierra con él.
 - Está prohibido cazar con luna llena, y quien lo hace sale al hielo y no vuelve a ser visto.
 - El marfil de morsa se cambia en [[Koidusaared]] por sal y hierro.
-
-## Poderes
-- **Bandas del Hielo**. Pequeñas bandas de cazadores de morsa y foca, sin jefe fijo; el chamán decide los tabúes de caza.
 
 ## Relaciones
 Casi aislada; comercia marfil con [[Koidusaared]].

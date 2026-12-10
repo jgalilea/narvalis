@@ -3,12 +3,17 @@ tipo: "región"
 description: "Costa seca con puerto sagrado, cultos lunares y de las mareas, y astilleros. Por mar compra pólvora a Notia y es la puerta de entrada de la Mecánica Antigua en Yunlán."
 continente: "[[Yunlán]]"
 idioma_real: "Cantonés"
+clima: "Costa mediterránea seca e interior desértico, con una hondonada circular (el Anillo)"
+recursos: "Sal, aceite, vino, pesca, astilleros"
 poblacion: 12000000
 gobierno: "Ciudades-estado"
 postura: "Mixta"
 desarrollo: "Alto"
 ferales:
   - "Agua"
+religion:
+  - "Culto de la luna y de las mareas"
+capital: "[[Sing-gong]]"
 problema_vigente: "El puerto sagrado vive de mirar hacia otro lado"
 problema_vigente_texto: "Sus astilleros arman a todos y el Anillo es un nido de contrabandistas con bendición de templo."
 problema_inminente: "La Ordnung exige cerrar el puerto"
@@ -29,9 +34,6 @@ Los Ferales de agua remolcan los astilleros y los barcos de la costa. Por mar ll
 - El puerto sagrado se cierra durante la marea más alta del año, y nadie puede entrar ni salir durante una noche.
 - Los astilleros construyen barcos de casco doble para amortiguar los golpes de los Ferales.
 - Los gremios discuten si los cañones son una ofensa a los Ferales de agua.
-
-## Poderes
-- **Sing-gong** («puerto santo»). El puerto sagrado del Anillo, que vive de mirar hacia otro lado.
 
 ## Relaciones
 Rival de [[Sai-kháu]], vecina de [[Nányuán]] y de [[Sykaon]] y puerta marítima hacia Notia. En su extremo este está la Muralla del Cuello, que guarnece Nánguó, y al otro lado, [[Whenuatonga]] ([[Frontera del Cuello]]). Que la pólvora entre por sus puertos, a pocos días de la frontera, es lo que más teme Moananui.

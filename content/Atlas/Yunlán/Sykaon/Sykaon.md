@@ -3,6 +3,8 @@ tipo: "región"
 description: "Estado de regadío con funcionarios de aguas. El más burocrático del mundo: cada Feral está registrado y casi todo necesita un permiso."
 continente: "[[Yunlán]]"
 idioma_real: "Wu"
+clima: "Cuenca seca y cerrada, regada por ríos con crecidas de deshielo"
+recursos: "Arroz y trigo de regadío, pescado, canales, sal"
 poblacion: 28000000
 gobierno: "Estado unificado"
 postura: "Ferales (regulada)"
@@ -10,6 +12,9 @@ desarrollo: "Muy alto"
 ferales:
   - "Agua"
   - "Físicos"
+religion:
+  - "Culto de los ríos y de los nombres"
+capital: "[[Dhuzen]]"
 problema_vigente: "El Registro de las Aguas exige culpables"
 problema_vigente_texto: "Una mala cosecha implica funcionarios condenados; el cargo de «registrador» se ha convertido en una sentencia de muerte."
 problema_inminente: "Una crecida mayor de lo previsto"
@@ -30,9 +35,6 @@ El Estado emplea Ferales de agua y físicos para abrir canales, levantar diques 
 - Un funcionario de aguas puede ser condenado por una crecida que no predijo.
 - El «Registro de las Aguas» tiene miles de volúmenes, y se rumorea que contiene el nombre de cada Feral.
 - Los campesinos creen que el nombre del río cambia si lo pronuncias mal, y por eso se les enseña a decirlo con acento exacto.
-
-## Poderes
-- **El Registro de las Aguas**. La administración del estado de regadío: registra crecidas, canales y cosechas, y sus funcionarios responden con su vida de cada error.
 
 ## Relaciones
 Depende del agua de [[Ggurmop]] y compite con [[Nányuán]] por el grano; envía tropas a la [[Frontera del Cuello]] en arenavíos por el [[Hànhǎi]], a través de [[Waanhói]].

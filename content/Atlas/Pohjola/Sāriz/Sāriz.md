@@ -3,12 +3,17 @@ tipo: "región"
 description: "Comunidades diminutas, aisladas por la banquisa y la noche polar. Leyendas de barcos desaparecidos en la niebla; punto de relevo de navegantes."
 continente: "[[Pohjola]]"
 idioma_real: "Livonio"
+clima: "Islas árticas con noche polar y banquisa"
+recursos: "Aves marinas, huevos, foca"
 poblacion: 150000
 gobierno: "Clanes y asambleas"
 postura: "Ferales (espiritual)"
 desarrollo: "Bajo"
 ferales:
   - "Agua"
+religion:
+  - "Culto a los muertos de la noche polar"
+capital: "[[Kēra]]"
 problema_vigente: "Una escala olvidada"
 problema_vigente_texto: "Los navegantes pasan cada vez menos por estas islas, y las comunidades viven de lo que arroja el mar."
 problema_inminente: "Un barco sin tripulación"
@@ -29,9 +34,6 @@ Los Ferales de agua habitan los bancos de hielo. Los isleños no los vinculan: l
 - Hay una isla que aparece y desaparece con el hielo, y los marineros la llaman «la que no está».
 - Cuando un barco no vuelve, los isleños dejan una luz encendida durante un año.
 - Dicen que las noches polares largas hacen hablar a los muertos, y por eso nadie sale solo.
-
-## Poderes
-- **Guardianes del Relevo**. Las familias que mantienen el refugio de la isla y atienden a los barcos que pasan.
 
 ## Relaciones
 Punto de relevo de los navegantes entre [[Mearragáddi]] y la península de [[Tanimaitso]], en Moananui, que queda al sur; sus leyendas de barcos desaparecidos hacen que muchos eviten su ruta.

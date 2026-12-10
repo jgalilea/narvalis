@@ -17,17 +17,7 @@ La familia urálica encaja porque reúne pueblos de bosque frío, tundra y costa
 Para nombres: armonía vocálica, muchos casos gramaticales, consonantes y vocales largas (finés, estonio, húngaro).
 
 ## Regiones
-| Región | Idioma | Clima (lat. aprox.) | Recursos |
-| --- | --- | --- | --- |
-| [[Vörkar]] | Komi | Cordillera occidental: cumbres glaciadas y meseta minera, con 8 meses de invierno | Hierro, cobre, plata; pastos de verano |
-| [[Serya]] | Nenets | Franja de glaciares y nieve perpetua en la costa polar, vientos polares; casi despoblada | Hielo, caza de animales de pelaje |
-| [[Mearragáddi]] | Sami septentrional | Costa de glaciares y fiordos, nieblas y lluvia fría | Pesca, foca, aceite de ballena, madera flotante |
-| [[Rajamaa]] | Finés | Tierras bajas del sur: continental frío, bosque mixto, lagos y fiordos; veranos cortos pero cultivables | Cebada, centeno, madera, ámbar, hierro de pantano, puertos comerciales |
-| [[Keleti Puszta]] | Húngaro | Estepa fría y seca entre la cordillera y el mar, inviernos largos | Caballos, ganado, grano, pieles |
-| [[Urtyl]] | Mansi | Cordillera oriental, la más alta: glaciares arriba y valles boscosos con mucha nieve | Madera, minerales, pieles, pesca de río |
-| [[Koidusaared]] | Estonio | Cabo helado e islotes fríos y ventosos, mar helado en invierno | Pesca, foca, sal, ámbar |
-| [[Tyaba]] | Nganasano | Costa ártica con hielo al norte, tundra e islas más templadas al sur | Morsa y foca (marfil), pesca, renos |
-| [[Sāriz]] | Livonio | Islas árticas con noche polar y banquisa | Aves marinas, huevos, foca |
+![[Regiones del continente.base]]
 
 ## Geografía y clima
 El continente más al norte del mundo: una franja ancha que corre de oeste a este cerca del polo, en tres bandas. Al norte, la costa polar está cubierta por el hielo de Serya. En el centro corre la gran cordillera: Vörkar, minera, al oeste, y Urtyl, más alta y con valles de bosque, al este, separadas por un collado. Al sur, al pie de las montañas, las tierras bajas de Rajamaa, con bosque, lagos y fiordos, son la única zona cultivable de peso y miran al mar central. En los extremos están la costa de glaciares y niebla de Mearragáddi (oeste) y la estepa de Keleti Puszta (este). Al otro lado de un estrecho, al este, hay otra tierra helada: el cabo de Koidusaared y la costa de Tyaba. Al noroeste, las islas árticas de Sāriz. Inviernos largos y noche polar; los ríos y la costa son las vías de comunicación. Se llega al resto del mundo por mar.
@@ -46,4 +36,3 @@ Aceptan los Ferales, pero la dispersión y el frío frenan el desarrollo: es med
 
 **Tendencia y excepciones.** Todo el continente acepta a los Ferales como espíritus, y las diferencias son de grado. Rajamaa es la excepción: al ser la región urbana y la que mira al mar central, es mixta y hace de bisagra con la [[Mecánica Antigua]] de Majmaʿ, a veces en tensión con la estepa de Keleti Puszta, que la asalta.
 
-![[Regiones.base#Regiones del continente]]

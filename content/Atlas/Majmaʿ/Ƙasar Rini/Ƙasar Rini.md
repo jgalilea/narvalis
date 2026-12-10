@@ -3,6 +3,8 @@ tipo: "región"
 description: "Ciudades amuralladas de artesanos del cuero y los tintes, con gremios de mercaderes. Los cultos de posesión se confunden con el Vínculo, y los gremios controlan a los Vinculadores."
 continente: "[[Majmaʿ]]"
 idioma_real: "Hausa"
+clima: "Ecuatorial: bosque en la costa y sabana en el interior, estación seca y de lluvias"
+recursos: "Algodón, índigo, cuero, oro, sal"
 poblacion: 7000000
 gobierno: "Ciudades-estado"
 postura: "Ferales (regulada)"
@@ -15,6 +17,9 @@ problema_vigente_texto: "Los curtidores y tintoreros imponen sus precios, y los 
 problema_inminente: "Una huelga de tintes"
 problema_inminente_texto: "Si los gremios paran, medio mundo se queda sin tela, y los mercaderes de todos los bloques lo sufrirán."
 estado: "borrador"
+religion:
+  - "Cultos de posesión"
+capital: "[[Birnin Shuɗi]]"
 ---
 
 ## Geografía y economía
@@ -30,10 +35,6 @@ Los gremios controlan a los [[Vinculadores]] y regulan los Ferales físicos. Los
 - Un poseído habla con la voz de un Feral y tiene derecho a decir verdades incómodas.
 - El índigo más caro se obtiene en lunas nuevas, cuando los tintoreros ayunan.
 - Los aprendices de tintorero tienen las manos teñidas de azul de por vida y se reconocen por ello.
-
-## Poderes
-- **Sarki** («rey»). El jefe de cada ciudad amurallada.
-- **Ƙungiya** («gremio»). Los gremios de curtidores y tintoreros, que mandan más que los reyes.
 
 ## Relaciones
 Rival de [[Bilād al-Wasaṭ]] por la ruta del oro.

@@ -4,6 +4,8 @@ filters:
     - not:
         - file.inFolder("90_Sistema")
 formulas:
+  millones: '(poblacion / 1000000).round(2)'
+  bloque: 'if(postura.startsWith("Ferales"), "Ferales", if(postura.startsWith("Mixta"), "Mixtos", "Mecánica Antigua"))'
   pob: 'if(poblacion >= 1000000, (poblacion / 1000000).toFixed(1).replace(".0", "").replace(".", ",") + " M", (poblacion / 1000).round() + " mil")'
 properties:
   file.name:
@@ -14,6 +16,10 @@ properties:
     displayName: Continente
   postura:
     displayName: Postura
+  poblacion:
+    displayName: Habitantes
+  formula.millones:
+    displayName: Millones
   desarrollo:
     displayName: Desarrollo
   ferales:
@@ -22,6 +28,12 @@ properties:
     displayName: Gobierno
   description:
     displayName: Identidad
+  idioma_real:
+    displayName: Lengua
+  clima:
+    displayName: Clima
+  recursos:
+    displayName: Recursos
 views:
   - type: table
     name: Todas las regiones
@@ -54,17 +66,44 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: Regiones del continente
-    filters:
-      and:
-        - file.inFolder(this.file.folder)
+    name: Por gobierno
+    groupBy:
+      property: gobierno
+      direction: ASC
     order:
       - file.name
-      - formula.pob
+      - continente
       - postura
-      - desarrollo
-      - ferales
       - description
     sort:
       - property: file.name
         direction: ASC
+  - type: table
+    name: Geografía
+    groupBy:
+      property: continente
+      direction: ASC
+    order:
+      - file.name
+      - continente
+      - idioma_real
+      - clima
+      - recursos
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Tres bloques
+    groupBy:
+      property: formula.bloque
+      direction: ASC
+    order:
+      - file.name
+      - continente
+      - postura
+      - formula.millones
+    sort:
+      - property: file.name
+        direction: ASC
+    summaries:
+      formula.millones: Sum

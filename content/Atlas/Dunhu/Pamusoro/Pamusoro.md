@@ -3,12 +3,17 @@ tipo: "región"
 description: "Reyes-sacerdotes y capitales de piedra sin mortero, levantadas por Ferales físicos. El corazón político de Dunhu y su fuente de oro y ganado."
 continente: "[[Dunhu]]"
 idioma_real: "Shona"
+clima: "Meseta tropical de altura: sabana fresca, lluvias de verano y estación seca"
+recursos: "Oro, cobre, ganado, mijo, granito"
 poblacion: 11000000
 gobierno: "Estado unificado"
 postura: "Ferales"
 desarrollo: "Alto"
 ferales:
   - "Físicos"
+capital: "[[Dzimba Huru]]"
+religion:
+  - "Culto a los antepasados reales"
 problema_vigente: "Un rey enfermo y ningún heredero claro"
 problema_vigente_texto: "El rey-sacerdote envejece y sus hijos y sus ancestros reales no coinciden en quién debe suceder."
 problema_inminente: "La sucesión parte el reino"
@@ -29,10 +34,6 @@ Los Ferales físicos levantan los muros de piedra sin mortero y guardan el ganad
 - Se dice que los Ferales ensamblan los muros escuchando a las piedras.
 - Al morir un rey se sacrifica un buey y se abre un muro nuevo en su honor.
 - Cada capital tiene una torre cónica sin puerta, de la que nadie recuerda la función.
-
-## Poderes
-- **Mambo** («el rey»). El rey-sacerdote, que gobierna desde Dzimba, y cuya salud y sucesión preocupan a todo el reino.
-- **Dzimba** («las casas (de piedra)»). La capital de piedra sin mortero, con sus gobernadores y su corte.
 
 ## Relaciones
 Núcleo político de Dunhu; vende oro a [[Rasi Mashariki]] y compite con Amabhaya.

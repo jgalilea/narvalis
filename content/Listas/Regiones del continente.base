@@ -1,0 +1,59 @@
+filters:
+  and:
+    - tipo == "región"
+    - not:
+        - file.inFolder("90_Sistema")
+formulas:
+  pob: 'if(poblacion >= 1000000, (poblacion / 1000000).toFixed(1).replace(".0", "").replace(".", ",") + " M", (poblacion / 1000).round() + " mil")'
+properties:
+  file.name:
+    displayName: Región
+  formula.pob:
+    displayName: Población
+  postura:
+    displayName: Postura
+  desarrollo:
+    displayName: Desarrollo
+  ferales:
+    displayName: Ferales
+  description:
+    displayName: Identidad
+  idioma_real:
+    displayName: Lengua
+  clima:
+    displayName: Clima
+  recursos:
+    displayName: Recursos
+views:
+  - type: table
+    name: Sociedad
+    filters:
+      and:
+        - or:
+          - file.inFolder(this.file.folder)
+          - this.file.ext == "base"
+    order:
+      - file.name
+      - formula.pob
+      - postura
+      - desarrollo
+      - ferales
+      - description
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Geografía
+    filters:
+      and:
+        - or:
+          - file.inFolder(this.file.folder)
+          - this.file.ext == "base"
+    order:
+      - file.name
+      - idioma_real
+      - clima
+      - recursos
+    sort:
+      - property: file.name
+        direction: ASC

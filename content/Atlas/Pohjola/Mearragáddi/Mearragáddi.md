@@ -3,12 +3,17 @@ tipo: "región"
 description: "Culto a los ahogados y a los espíritus de la niebla. Los Ferales de niebla se consideran mensajeros de los muertos, y los pescadores no los cazan."
 continente: "[[Pohjola]]"
 idioma_real: "Sami septentrional"
+clima: "Costa de glaciares y fiordos, nieblas y lluvia fría"
+recursos: "Pesca, foca, aceite de ballena, madera flotante"
 poblacion: 600000
 gobierno: "Clanes y asambleas"
 postura: "Ferales"
 desarrollo: "Medio-bajo"
 ferales:
   - "Agua"
+religion:
+  - "Culto a los ahogados"
+capital: "[[Sáivu]]"
 problema_vigente: "Los ahogados no descansan"
 problema_vigente_texto: "Las nieblas se tragan barcas con más frecuencia y las aldeas ofrecen más y más a los ahogados sin que cese."
 problema_inminente: "Un ballenero quiere la ballena sagrada"
@@ -29,10 +34,6 @@ Los Ferales de niebla traen y alejan la bruma, y las aldeas los respetan porque 
 - Cada aldea guarda un «libro de los ahogados» con los nombres de todos los muertos en el mar y lo consulta antes de zarpar.
 - Quien oye su propio nombre entre la niebla va a morir pronto, y los marineros se tapan los oídos con cera.
 - Las mujeres tejen las redes con cabello de los ahogados para atraer la buena suerte.
-
-## Poderes
-- **Siida** («comunidad (de familias)»). Las aldeas de pescadores, gobernadas por asambleas de familias.
-- **[[Noaidi]]** («chamanes»). Los chamanes que hablan con los ahogados y con los espíritus de la niebla.
 
 ## Relaciones
 Comercia pescado seco y aceite con [[Rajamaa]], su vecina por el sureste, y teme a los barcos de [[Koidusaared]] que pescan en su costa. Detrás de sus glaciares empieza [[Serya]].

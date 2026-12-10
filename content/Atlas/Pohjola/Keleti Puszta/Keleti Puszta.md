@@ -3,6 +3,8 @@ tipo: "región"
 description: "Jinetes y señores de la guerra, con culto al cielo y al caballo. Los jinetes de élite montan Ferales físicos y de viento. Asaltan Rajamaa y se reúnen en asambleas de clanes."
 continente: "[[Pohjola]]"
 idioma_real: "Húngaro"
+clima: "Estepa fría y seca entre la cordillera y el mar, inviernos largos"
+recursos: "Caballos, ganado, grano, pieles"
 poblacion: 1900000
 gobierno: "Clanes y asambleas"
 postura: "Ferales (guerrera)"
@@ -10,6 +12,9 @@ desarrollo: "Medio"
 ferales:
   - "Físicos"
   - "Viento"
+religion:
+  - "Culto al Cielo y al Caballo"
+capital: "[[Szekérvár]]"
 problema_vigente: "Cada invierno trae hambre y saqueo"
 problema_vigente_texto: "Sin rey, los señores de guerra se disputan los pastos y el ganado, y el hambre los empuja hacia Rajamaa."
 problema_inminente: "Un señor de la guerra reúne a los clanes"
@@ -31,9 +36,5 @@ Los jinetes de élite montan Ferales físicos y de viento, y los [[Vinculadores]
 - Las asambleas se celebran a caballo, y quien se baja pierde el derecho a hablar.
 - Cada primavera se elige un «Rey del Viento» por un año, que gobierna mientras sople del este.
 
-## Poderes
-- **Hét Törzs** («las siete tribus»). La liga de siete grandes tribus de jinetes, sin rey, que se reúne solo para el saqueo.
-- **Sólyom Törzs** («tribu del halcón»). La tribu cuyo caudillo reúne a los demás y promete una nueva Gran Incursión.
-
 ## Relaciones
-Asalta [[Rajamaa]] (ver [[Conflictos regionales]]) por ganado y botín; [[Urtyl]] le abastece de madera y pieles.
+Asalta [[Rajamaa]] (ver [[Incursiones de la Marca]]) por ganado y botín; [[Urtyl]] le abastece de madera y pieles.

@@ -17,16 +17,7 @@ La familia sino-tibetana encaja porque va de las mesetas altas (tibetano) a los 
 Para nombres: raíces cortas de una o dos sílabas, tonos y combinaciones de sílabas cerradas (chino) o con consonantes finales (tibetano, birmano).
 
 ## Regiones
-| Región | Idioma | Clima (lat. aprox.) | Recursos |
-| --- | --- | --- | --- |
-| [[Sai-kháu]] | Min nan | Tropical húmedo con monzón, golfo y bahías | Arroz, especias, perlas, pesca, puertos |
-| [[Gangchen]] | Tibetano | Macizo occidental con nieve perpetua y altiplanos fríos y secos | Sal, oro, jade, plantas medicinales; de aquí nacen los ríos del oeste |
-| [[Myauktaing]] | Birmano | Tropical húmedo, penínsulas y bahías con monzón | Teca, especias, arroz, perlas |
-| [[Ggurmop]] | Yi (nuosu) | Montaña alta con nieve y valles altos con terrazas | Té de montaña, plata, jade, madera |
-| [[Yenkwa]] | Newar | Costa noreste verde y cuencas altas templadas, casi sin estaciones | Seda, porcelana, papel, arroz de altura |
-| [[Sykaon]] | Wu | Cuenca seca y cerrada, regada por ríos con crecidas de deshielo | Arroz y trigo de regadío, pescado, canales, sal |
-| [[Nányuán]] | Mandarín | Seco: llanuras de regadío al norte, estepa y desierto ([[Hànhǎi]]) al sur | Trigo, mijo, ganado, caballos, hierro, carbón |
-| [[Waanhói]] | Cantonés | Costa mediterránea seca e interior desértico, con una hondonada circular (el Anillo) | Sal, aceite, vino, pesca, astilleros |
+![[Regiones del continente.base]]
 
 ## Geografía y clima
 El mayor continente del mundo, cruzado por el ecuador, con dos mitades muy distintas. La mitad norte es verde y húmeda: las costas tropicales y de monzón de Sai-kháu, Myauktaing y Yenkwa. En el centro se alzan dos macizos nevados en pleno trópico, Gangchen al oeste y Ggurmop al este, de los que nacen los grandes ríos. La mitad sur es seca: las llanuras de regadío de Nányuán al pie de los macizos, la cuenca cerrada de Sykaon y, más allá, el [[Hànhǎi]], el mayor desierto del mundo, que llega hasta la costa mediterránea de Waanhói. Por el este, un istmo estrecho, el Cuello, lo une a Moananui: es la única frontera terrestre entre dos familias lingüísticas, cerrada por la Muralla del Cuello. Con el resto del mundo comunica por mar.
@@ -45,4 +36,3 @@ El mayor desarrollo del mundo, por la combinación de Ferales aceptados y de Est
 
 **Tendencia y excepciones.** Estados que regulan a los Ferales con burocracia y funcionarios. Gangchen y Ggurmop, en las montañas, los viven de forma monástica o guerrera. Yenkwa y Waanhói son mixtas: la primera por sus escribas y gremios, que estudian la [[Mecánica Antigua]], y la segunda por sus puertos, abiertos a Notia.
 
-![[Regiones.base#Regiones del continente]]

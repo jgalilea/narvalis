@@ -1,0 +1,33 @@
+filters:
+  and:
+    - tipo == "continente"
+    - not:
+        - file.inFolder("90_Sistema")
+properties:
+  file.name:
+    displayName: Continente
+  idioma_real:
+    displayName: Familia lingüística
+  clima:
+    displayName: Clima
+  description:
+    displayName: Qué es
+views:
+  - type: table
+    name: Continentes
+    order:
+      - file.name
+      - idioma_real
+      - clima
+      - description
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Lenguas
+    order:
+      - file.name
+      - idioma_real
+    sort:
+      - property: file.name
+        direction: ASC

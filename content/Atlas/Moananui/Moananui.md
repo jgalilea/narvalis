@@ -17,16 +17,7 @@ La familia austronesia encaja porque es la que más lenguas reparte entre islas 
 Para nombres: sílabas abiertas (consonante + vocal), pocas consonantes finales y reduplicaciones (hawaiano, maorí, malayo, cebuano).
 
 ## Regiones
-| Región | Idioma | Clima (lat. aprox.) | Recursos |
-| --- | --- | --- | --- |
-| [[Tqalaq]] | Atayal | Cordillera ecuatorial con nieve en las cimas y selvas de niebla | Obsidiana, oro, maderas finas, plantas medicinales |
-| [[Pesisir Isuk]] | Javanés | Tropical húmedo a subtropical, costas bajas y lagos; cruza el borde del mapa hasta el norte del Cuello | Arroz, pescado, especias, textiles |
-| [[Whenuatonga]] | Maorí | Interior seco de colinas y costa sur templada y húmeda; llega hasta el Cuello | Madera, fibras, pesca, piedra verde, aves, ganado |
-| [[Tanimaitso]] | Malgache | Larga península de colinas, de subpolar (norte) a subtropical (sur): pinos arriba, bosque húmedo abajo | Madera, miel, hierro, piedra, cultivo en terrazas |
-| [[Kapulohan]] | Cebuano | Costa oriental y archipiélago, tropical con monzón y tifones, aguas poco profundas | Pesca, perlas, coco, especias, sal |
-| [[Veivanua]] | Fiyiano | Costa sureste e islas volcánicas y de coral, tropicales; una gran isla templada al sur | Coco, tubérculos, pescado, tortuga, madera de canoa |
-| [[Pantai Fajar]] | Malayo | Mitad oeste de la gran isla del este: costas subtropicales húmedas, interior seco, estrechos | Especias, pimienta, estaño, arroz, puertos |
-| [[Mauna Wanaʻao]] | Hawaiano | Macizo volcánico de la mitad este de la gran isla del este: cumbre nevada en invierno, selva en las laderas | Basalto, obsidiana, coral, pescado, suelos volcánicos |
+![[Regiones del continente.base]]
 
 ## Geografía y clima
 Una masa de tierra tropical en el extremo oeste, que continúa al otro lado del borde del mapa hasta el istmo del Cuello, donde toca Yunlán. En el centro se alza la cordillera nevada de Tqalaq; al oeste quedan las llanuras de arroz y lagos de Pesisir Isuk, y al este, la costa y el mar interior de islas de Kapulohan y Veivanua. Al norte se estira la larga península de Tanimaitso, y al suroeste, las tierras secas de Whenuatonga, que guardan la frontera con Yunlán. Al este, separada por estrechos, está la gran isla que comparten Pantai Fajar y el volcán de Mauna Wanaʻao. Al sur, una gran isla templada de Veivanua. Clima tropical con monzón y tifones. El mar es la carretera: casi todo se hace por agua.
@@ -45,4 +36,3 @@ El continente más favorable a los Ferales: [[Ferales de Agua|de agua]] en todos
 
 **Tendencia y excepciones.** El continente más favorable a los Ferales: casi todas las regiones los veneran, cada una a su manera. Pantai Fajar, la talasocracia más abierta, es la excepción: mixta por su comercio con Majmaʿ. Pesisir Isuk y Tanimaitso son las de Estado más sólido y las más cercanas a Yunlán en su modo de gobernar.
 
-![[Regiones.base#Regiones del continente]]

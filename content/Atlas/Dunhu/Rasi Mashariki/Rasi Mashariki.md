@@ -3,6 +3,8 @@ tipo: "región"
 description: "Ciudades-estado de piedra de coral, cosmopolitas, con cultos mezclados con ritos de mercaderes. Abierta a Majmaʿ, comercia con tecnología y no depende de los reyes de la meseta."
 continente: "[[Dunhu]]"
 idioma_real: "Suajili"
+clima: "Tropical costero con monzón y costa abierta al océano"
+recursos: "Marfil, especias, oro, comercio de altura"
 poblacion: 6000000
 gobierno: "Ciudades-estado"
 postura: "Mixta"
@@ -10,6 +12,10 @@ desarrollo: "Alto"
 ferales:
   - "Agua"
   - "Físicos"
+capital: "[[Matumbawe]]"
+religion:
+  - "[[El Mīzān]]"
+  - "Cultos locales de mercaderes"
 problema_vigente: "Firmaron el pacto y venden pólvora"
 problema_vigente_texto: "Las ciudades-estado firmaron el Pacto de la Balanza y son el mejor mercado de especias y de licencias."
 problema_inminente: "Los cultos locales se rebelan"
@@ -33,10 +39,6 @@ El [[El Mīzān|Mīzān]] llega con las rutas de especias y choca con los cultos
 - Los mercaderes juran sobre una concha y se cree que una mentira se «oye» en la concha.
 - Cada ciudad tiene su lengua de comercio, con cientos de palabras de Majmaʿ.
 - Los marineros llevan un bolsillo cosido en la ropa para los dientes de sus compañeros muertos.
-
-## Poderes
-- **Matumbawe** («los corales»). Ciudad-estado de piedra de coral, con una corte de mercaderes.
-- **Bandari Kuu** («el gran puerto»). El puerto principal de la costa, donde se vende la pólvora con licencia.
 
 ## Relaciones
 Abierta a Majmaʿ; independiente de los reyes de [[Pamusoro]], a quienes vende y de los que depende.

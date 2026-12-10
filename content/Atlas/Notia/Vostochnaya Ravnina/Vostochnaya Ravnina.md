@@ -3,12 +3,17 @@ tipo: "región"
 description: "Principados de terratenientes y campesinos, con culto a los iconos. Los inviernos paralizan las guerras, y en la frontera con Rytų Ragas hay una guerra religiosa."
 continente: "[[Notia]]"
 idioma_real: "Ruso"
+clima: "Subpolar continental, llanura de turba y estepa fría"
+recursos: "Centeno, avena, pieles, abedul, hierro"
 poblacion: 8000000
 gobierno: "Reinos y principados"
 postura: "Mecánica Antigua"
 desarrollo: "Medio-bajo"
 ferales:
   - "Físicos"
+religion:
+  - "[[Die Ordnung]]"
+capital: "[[Zimovye]]"
 problema_vigente: "Un invierno que paraliza las guerras"
 problema_vigente_texto: "Los principados solo combaten en verano, y los terratenientes acumulan deudas con la banca de Terre dello Stretto."
 problema_inminente: "Primera guerra con pólvora"
@@ -32,10 +37,6 @@ La [[Die Ordnung|Ordnung]] ha convertido a muchos principados y organiza cruzada
 - Los iconos se pintan con un ojo cerrado para que el santo no vea los pecados del dueño.
 - Las campañas se paran en invierno y los ejércitos hibernan en granjas.
 - Los príncipes fundan un monasterio por cada victoria y lo dotan con tierras.
-
-## Poderes
-- **Novoreka** («río nuevo»). Principado de terratenientes y campesinos, rico en centeno, que compra pólvora a la banca.
-- **Belogor** («monte blanco»). Principado fronterizo con Rytų Ragas, devoto del culto de los iconos y centro de la guerra religiosa.
 
 ## Relaciones
 Enemiga de [[Rytų Ragas]], con la que comparte tierra; [[Bogenland]] queda al otro lado del mar.

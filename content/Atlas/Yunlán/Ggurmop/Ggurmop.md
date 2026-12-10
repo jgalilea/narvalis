@@ -3,6 +3,8 @@ tipo: "región"
 description: "Clanes de montaña con linajes nobles y castas guerreras, y culto a los picos y las cuevas. Sus guerreros se visten con armaduras de Placas Ferales, su fuente de prestigio."
 continente: "[[Yunlán]]"
 idioma_real: "Yi (nuosu)"
+clima: "Montaña alta con nieve y valles altos con terrazas"
+recursos: "Té de montaña, plata, jade, madera"
 poblacion: 5000000
 gobierno: "Clanes y asambleas"
 postura: "Ferales (guerrera)"
@@ -10,6 +12,9 @@ desarrollo: "Medio"
 ferales:
   - "Físicos"
   - "Tierra (placas)"
+religion:
+  - "Culto a las cumbres antepasadas"
+capital: "[[Jjiexyp]]"
 problema_vigente: "Los linajes venden las placas al mejor postor"
 problema_vigente_texto: "Las castas guerreras se disputan el negocio de las placas y cada linaje tiene su propio comprador."
 problema_inminente: "Nányuán quiere el monopolio"
@@ -30,10 +35,6 @@ Sus guerreros se visten con armaduras de [[Placas Ferales]] heredadas de generac
 - Una armadura de placas pasa de padre a hijo, y cada abolladura lleva un nombre propio.
 - Los duelos entre nobles se resuelven por el número de Ferales que cada uno mate sin ayuda.
 - Los clanes adoran a las cumbres como a antepasados, y cada clan tiene la suya.
-
-## Poderes
-- **Linajes de las Placas**. Nobles dueños de las cuevas de placas, que compiten entre sí por el mejor comprador.
-- **Casta Guerrera**. Guerreros de los clanes de montaña, que sirven a quien paga y a su linaje.
 
 ## Relaciones
 Rival de [[Gangchen]] por los peregrinos y de [[Yenkwa]] por el té; vende placas a [[Nányuán]]. De sus nieves depende el agua de [[Sykaon]].

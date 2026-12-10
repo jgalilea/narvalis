@@ -3,12 +3,17 @@ tipo: "región"
 description: "Pueblos de río y de selva con sociedades de iniciación con máscaras. La iniciación incluye un vínculo con un Feral de la selva, la «máscara viva»."
 continente: "[[Dunhu]]"
 idioma_real: "Lingala"
+clima: "Ecuatorial húmedo, selva y ríos"
+recursos: "Maderas, caucho, cacao, marfil"
 poblacion: 5000000
 gobierno: "Clanes y asambleas"
 postura: "Ferales (espiritual)"
 desarrollo: "Medio-bajo"
 ferales:
   - "Físicos"
+capital: "[[Mobembo]]"
+religion:
+  - "Espíritus del río y de las máscaras"
 problema_vigente: "Las máscaras guardan secretos peligrosos"
 problema_vigente_texto: "Las sociedades de iniciación esconden a Vinculadores y Amalgamados, y los forasteros no saben a quién creer."
 problema_inminente: "Cazadores furtivos"
@@ -29,9 +34,6 @@ La iniciación incluye un vínculo con un Feral de la selva, la «máscara viva�
 - Las máscaras de las sociedades están hechas con huesos de Ferales y se consideran vivas.
 - Los ríos se navegan solo de día, porque de noche pertenecen a los espíritus.
 - Los iniciados no pueden mostrar el rostro de su Feral a nadie fuera de su sociedad.
-
-## Poderes
-- **[[Sociedades de las Máscaras]]**. Las sociedades de iniciación que gobiernan en secreto los pueblos de río y de selva.
 
 ## Relaciones
 Aislada por la selva; limita con [[Pamusoro]] al sur, [[Rasi Mashariki]] al este y [[Nzadimbu]] al oeste.

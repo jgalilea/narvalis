@@ -3,12 +3,17 @@ tipo: "región"
 description: "Jefes sagrados, dobles canoas y navegación por las estrellas y el oleaje. Los Vinculadores navegan con Ferales de agua: la punta de lanza de las exploraciones."
 continente: "[[Moananui]]"
 idioma_real: "Fiyiano"
+clima: "Costa sureste e islas volcánicas y de coral, tropicales; una gran isla templada al sur"
+recursos: "Coco, tubérculos, pescado, tortuga, madera de canoa"
 poblacion: 3000000
 gobierno: "Poder sagrado o armado"
 postura: "Ferales (sagrada)"
 desarrollo: "Medio"
 ferales:
   - "Agua"
+capital: "[[Korowaqa]]"
+religion:
+  - "[[El Mauri]]"
 problema_vigente: "Los navegantes llevan el Mauri"
 problema_vigente_texto: "Sus barcos transportan misioneros y refugiados, y los capitanes se juegan la vida cada viaje."
 problema_inminente: "Los barcos son hundidos"
@@ -32,10 +37,6 @@ Los navegantes difunden el [[El Mauri|Mauri]] entre los puertos.
 - Los navegantes llevan mapas de varillas atadas que representan el oleaje.
 - Un barco no zarpa si el sacerdote no ha soñado el viaje.
 - Los navegantes muertos se devuelven al mar sobre una canoa en llamas.
-
-## Poderes
-- **Turaga** («jefe sagrado»). Los jefes sagrados, que cruzan el mar en dobles canoas y llevan el Mauri.
-- **Mataqali** («clanes»). Los clanes de navegantes, que deciden quién carga refugiados.
 
 ## Relaciones
 Explora hacia Majmaʿ, es rival de [[Kapulohan]] y cruza a diario el estrecho de [[Kalunga]], cuyo mercado le compra Ferales de agua.

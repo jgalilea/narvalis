@@ -3,12 +3,17 @@ tipo: "región"
 description: "Reyes menores isleños, monjes eremitas, cuentos y bardos, e islas de los muertos. Los monjes copian y custodian manuscritos antiguos sin compartirlos."
 continente: "[[Notia]]"
 idioma_real: "Irlandés"
+clima: "Frío oceánico, niebla y viento; hielo en la isla del sur"
+recursos: "Pesca, turba, lana, sal"
 poblacion: 1000000
 gobierno: "Reinos y principados"
 postura: "Mecánica Antigua (monástica)"
 desarrollo: "Bajo"
 ferales:
   - "Agua"
+religion:
+  - "[[Die Ordnung]]"
+capital: "[[Inis Taoide]]"
 problema_vigente: "Los monasterios guardan lo que otros quieren"
 problema_vigente_texto: "Los monjes eremitas conservan manuscritos de la Mecánica Antigua que el Archivio reclama."
 problema_inminente: "El Archivio exige los manuscritos"
@@ -32,10 +37,6 @@ Los monjes eremitas guardan los manuscritos del [[Die Ordnung|Ordnung]].
 - Las islas de los muertos están prohibidas a los vivos, y se dice que los barcos que se acercan reciben visitas.
 - Los monjes copian los libros con tinta hecha de turba y los guardan en cofres de roble.
 - Una isla desapareció bajo el mar con su monasterio, y los monjes siguen rezando por ella.
-
-## Poderes
-- **Ríthe** («reyes»). Los reyes menores de cada isla, que se disputan los pastos.
-- **Mainistreacha** («monasterios»). Los monasterios de los eremitas, que copian y guardan manuscritos antiguos sin compartirlos.
 
 ## Relaciones
 Proveedora de saberes copiados para la [[Die Ordnung|Ordnung]].

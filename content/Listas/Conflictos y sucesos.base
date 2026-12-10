@@ -6,7 +6,7 @@ filters:
     - not:
         - file.inFolder("90_Sistema")
 formulas:
-  anio: 'if(inicio, inicio, note.anio)'
+  anio: if(inicio, inicio, note.anio)
 properties:
   file.name:
     displayName: Nombre

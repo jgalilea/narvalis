@@ -17,17 +17,7 @@ La familia indoeuropea encaja porque es la que mayor variedad de climas cubre co
 Para nombres: vocales y sílabas abiertas en el norte (griego, italiano); consonantes duras y grupos en el centro (alemán, islandés); mutaciones y sonidos suaves en las islas (galés, irlandés); palatalizaciones en el este (ruso).
 
 ## Regiones
-| Región | Idioma | Clima (lat. aprox.) | Recursos |
-| --- | --- | --- | --- |
-| [[Suðurheiðar]] | Islandés | Meseta polar con ventisca y nieve casi todo el año | Hielo, hierro, azufre, ovejas resistentes, aguas termales |
-| [[Glannau'r Gorllewin]] | Galés | Archipiélago frío y aislado de fiordos y lagunas, inviernos largos | Pesca, madera, hierro de pantano |
-| [[Bogenland]] | Alemán | Templado fresco oceánico, bosques y praderas | Trigo, centeno, plata, hierro, madera, ferias |
-| [[Voreonisi]] | Griego | Isla de clima mediterráneo cálido, veranos secos | Olivo, vid, mármol, cerámica, pesca |
-| [[Terre dello Stretto]] | Italiano | Mediterráneo, de subtropical a templado | Vino, aceite, trigo, sal, mármol |
-| [[Na hOileáin Láir]] | Irlandés | Frío oceánico, niebla y viento; hielo en la isla del sur | Pesca, turba, lana, sal |
-| [[Vostochnaya Ravnina]] | Ruso | Subpolar continental, llanura de turba y estepa fría | Centeno, avena, pieles, abedul, hierro |
-| [[Rytų Ragas]] | Lituano | Subpolar a polar, península de roca y hielo | Pesca, ámbar, miel, pieles |
-| [[Ísoyggjar]] | Feroés | Polar extremo, hielo todo el año | Foca, aves marinas, hielo |
+![[Regiones del continente.base]]
 
 ## Geografía y clima
 Una Europa invertida: se enfría hacia el polo sur. La tierra principal baja de norte a sur: al norte, el clima mediterráneo de Terre dello Stretto y de la isla de Voreonisi; en el centro, la península templada de Bogenland; al sur, la meseta helada de Suðurheiðar. Al sureste baja hacia el polo la cadena de islas de niebla de Na hOileáin Láir, y más al sur está la isla de hielo de Ísoyggjar. Al este, separada por el mar, hay otra tierra: las llanuras de Vostochnaya Ravnina y, unido por un cuello, el cuerno de roca y hielo de Rytų Ragas. Al oeste, aislado y más cerca de Dunhu, el archipiélago de fiordos de Glannau'r Gorllewin. Los estrechos la fragmentan. Se conecta por mar con Majmaʿ y con Yunlán, cuya costa de Nányuán queda frente a Terre dello Stretto.
@@ -46,4 +36,3 @@ Los Ferales son escasos aquí: el frío y siglos de caza los han reducido. Es el
 
 **Tendencia y excepciones.** El continente tiende a rechazar a los Ferales y a recuperar la [[Mecánica Antigua]]. Las regiones del frío extremo (Suðurheiðar, Rytų Ragas, Ísoyggjar) se aferran a sus cultos antiguos y los aceptan: son la oposición interna, y chocan con sus vecinas del norte. Las regiones mixtas (Glannau'r Gorllewin, Voreonisi) están en la transición entre ambas posturas.
 
-![[Regiones.base#Regiones del continente]]

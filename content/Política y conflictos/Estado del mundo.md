@@ -11,11 +11,11 @@ estado: "borrador"
 Es el año 517 de la [[Era Feral]]. El mundo vive una tensión nueva: los Ferales siguen gobernando casi todo, pero en [[Notia]] hay una minoría que ha recuperado la [[Mecánica Antigua]] y ha vuelto a fabricar [[Pólvora Negra]], y el resto aún no sabe qué hacer con ello.
 
 ## Tres bloques
-| Bloque | Población | Regiones | Rasgo |
-|---|---|---|---|
-| **Ferales** | ~65 % (unos 195 millones) | Casi todas las regiones de [[Yunlán]], [[Dunhu]], [[Moananui]] y [[Pohjola]], y las tradicionales de [[Notia]] | La tecnología son ellos. Dominan en número y en recursos, pero no se coordinan. |
-| **Mixtos** | ~24 % (unos 72 millones) | [[Majmaʿ]] salvo Gżira, y [[Yenkwa]], [[Waanhói]], [[Rasi Mashariki]], [[Pantai Fajar]], [[Rajamaa]], [[Voreonisi]] y [[Glannau'r Gorllewin]] | Usan Ferales y Mecánica Antigua según convenga, venden a ambos bloques y gestionan la tensión, sobre todo bajo el [[El Mīzān\|Mīzān]]. |
-| **Mecánica Antigua** | ~11 % (unos 33 millones) | [[Bogenland]], [[Terre dello Stretto]], [[Vostochnaya Ravnina]], [[Na hOileáin Láir]] y [[Gżira tal-Qamar]] | Pocos Ferales, tecnología recuperada y la [[Die Ordnung\|Ordnung]] como cohesión. Es pequeña, joven y bien armada. |
+![[Regiones.base#Tres bloques]]
+
+- **Ferales:** la tecnología son ellos. Dominan en número y en recursos, pero no se coordinan.
+- **Mixtos:** usan Ferales y Mecánica Antigua según convenga, venden a ambos bloques y gestionan la tensión, sobre todo bajo el [[El Mīzān|Mīzān]].
+- **Mecánica Antigua:** pocos Ferales, tecnología recuperada y la [[Die Ordnung|Ordnung]] como cohesión. Es pequeña, joven y bien armada.
 
 ## Tres religiones, tres posturas
 - [[Die Ordnung]]: contra los Ferales, con un ejército propio ([[Ordenshüter]]) y la tecnología en sus manos.
@@ -23,13 +23,9 @@ Es el año 517 de la [[Era Feral]]. El mundo vive una tensión nueva: los Ferale
 - [[El Mīzān]]: entre ambas, árbitro y notario de los tratados.
 
 ## Frentes abiertos
-| Conflicto | Dónde | Estado |
-|---|---|---|
-| [[Guerra de los Santuarios]] | Notia, frío del sur | Desde el año 138, estable y cruel |
-| [[La Cuestión de la Pólvora]] | Todo el mundo | Pacto de la Balanza (506), incumplido a medias |
-| [[Guerra de los Estrechos]] | Mar de Majmaʿ | Abierta desde el 498 |
-| [[Frontera del Cuello]] | Yunlán y Moananui | Tregua rota con frecuencia |
-| [[Conflictos regionales]] | Todos | Menores, constantes |
+![[Conflictos.base#Todos]]
+
+Los conflictos menores tienen su propia carpeta: [[Conflictos regionales]]. El [[Pacto de la Balanza]] (506) intenta frenar la pólvora y se incumple a medias.
 
 Además hay una tensión permanente: la caza de [[Amalgamados]], perseguidos por la Ordnung como herejes y por el Mauri como asesinos, y vigilados por el Mīzān como «falsificadores de peso».
 

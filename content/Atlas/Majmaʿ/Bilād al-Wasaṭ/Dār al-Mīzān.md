@@ -5,6 +5,9 @@ aliases:
   - "Casa de la Balanza"
 continente: "[[Majmaʿ]]"
 region: "[[Bilād al-Wasaṭ]]"
+poblacion: 200000
+gobierno: "Tribunal de medidores y consejo de ciudades-estado"
+postura: "Mixta"
 religion:
   - "[[El Mīzān]]"
 conocida_por: "Peregrinación y escuela de derecho de El Mīzān"
@@ -21,3 +24,17 @@ Es el centro de [[El Mīzān]]: la gran ciudad-puerto de [[Bilād al-Wasaṭ]] d
 
 ## Papel
 Es a la vez Meca y bolsa: se peregrina para pedir juicio, para jurar un contrato o simplemente para cerrar un negocio con garantía divina. Ninguna facción armada puede entrar con armas ni con Ferales sin licencia; la violación se castiga con el destierro y el embargo.
+
+## Zonas
+- **El Anillo de los Dos Puertos:** un puerto para las naves con Ferales (de viento y de agua) y otro, separado, para los navíos de Mecánica Antigua; entre ambos se extiende el Mercado de los Dos Platos. Los [[Ferales Físicos|Ferales físicos]] de carga mueven los fardos de un muelle a otro por una calzada de peso.
+- **La Ciudad de los Jueces:** barrio de tribunales y escuelas de derecho, alrededor de la [[Madrasat al-Qarīn]].
+- **El Barrio de los Peregrinos:** posadas y hospicios, con una tarifa fija por noche y por piedra.
+- **La Orilla del Cráter:** la ladera que sube al volcán dormido y a su lago, donde los jueces se lavan antes de una sentencia grave.
+
+## Capital de Bilād al-Wasaṭ
+Es la capital de hecho de una región de ciudades-estado: ninguna manda sobre las demás, pero todas acuden a su tribunal, que arbitra los fletes y los pleitos. Por eso es la única que puede llamarse capital sin que las otras se sientan sometidas.
+
+## Caras
+- **Medidora Zaynab bint Ṣāliḥ:** juez del Tribunal del Viento, famosa por no aceptar nunca el primer regalo.
+- **Hakim Ibrāhīm el Contador:** guardián del Archivo de las Medidas; dice conocer cada deuda del mundo.
+- **Umm Salmā:** peregrina que carga una piedra desde Notia y no sabe qué platillo elegir.

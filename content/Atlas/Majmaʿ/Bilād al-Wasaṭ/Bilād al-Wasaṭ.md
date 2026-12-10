@@ -3,6 +3,8 @@ tipo: "región"
 description: "Ciudades-puerto cosmopolitas con religión de ley y profecía y peregrinación central. Sus escuelas de derecho deciden quién puede entrar con qué Feral, y sus tribunales arbitran los fletes de medio mundo."
 continente: "[[Majmaʿ]]"
 idioma_real: "Árabe"
+clima: "Archipiélago subtropical fértil, con lluvias de invierno y un volcán dormido"
+recursos: "Trigo, palmeras, cobre, vidrio, fletes"
 poblacion: 13000000
 gobierno: "Ciudades-estado"
 postura: "Mixta"
@@ -15,6 +17,9 @@ problema_vigente_texto: "Las licencias y las sentencias se compran, y los Pesado
 problema_inminente: "Una crisis de legitimidad"
 problema_inminente_texto: "Un escándalo en Dār al-Mīzān puede derribar la fe en el Mīzān, justo cuando todas las partes lo necesitan como árbitro."
 estado: "borrador"
+religion:
+  - "[[El Mīzān]]"
+capital: "[[Dār al-Mīzān]]"
 ---
 
 ## Geografía y economía
@@ -33,10 +38,6 @@ Centro del [[El Mīzān|Mīzān]] con su sede en [[Dār al-Mīzān]]: allí est�
 - Una escuela de astronomía mide las estrellas con los ojos de un Feral de viento.
 - Los marinos dejan una ofrenda de agua dulce en cada puerto para no ser olvidados.
 - Antes de dictar una sentencia grave, los jueces se lavan en el lago del cráter, y se dice que el agua se enturbia si el juez ha aceptado un soborno.
-
-## Poderes
-- **Dār al-Mīzān** («casa de la balanza»). La ciudad santa del Mīzān (ver [[Dār al-Mīzān]]).
-- **Wādī al-Nakhl** («valle de las palmeras»). Ciudad agrícola de la isla mayor, rica en trigo y palmeras, que paga tributo a los medidores.
 
 ## Relaciones
 Corazón de Majmaʿ y cruce de todas las rutas marítimas; por tierra solo toca a [[Ƙasar Rini]], su rival por la ruta del oro.

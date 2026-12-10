@@ -14,7 +14,7 @@ const TIPOS = ["continente", "región", "asentamiento", "lugar", "organización"
 const PROBLEMAS = ["problema_vigente", "problema_vigente_texto", "problema_inminente", "problema_inminente_texto"]
 const OBLIGATORIOS = {
   continente: ["idioma_real", "clima", ...PROBLEMAS],
-  "región": ["continente", "idioma_real", "poblacion", "gobierno", "postura", "desarrollo", "ferales", ...PROBLEMAS],
+  "región": ["continente", "idioma_real", "clima", "recursos", "poblacion", "gobierno", "postura", "desarrollo", "ferales", ...PROBLEMAS],
   asentamiento: ["region"],
   lugar: [],
   personaje: [],

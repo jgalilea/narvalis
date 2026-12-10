@@ -3,6 +3,8 @@ tipo: "región"
 description: "Ciudades-estado marineras con oráculos y juegos rituales. Allí se celebran los juegos más famosos para Vinculadores, antecedente de la Liga Feral."
 continente: "[[Notia]]"
 idioma_real: "Griego"
+clima: "Isla de clima mediterráneo cálido, veranos secos"
+recursos: "Olivo, vid, mármol, cerámica, pesca"
 poblacion: 4000000
 gobierno: "Ciudades-estado"
 postura: "Mixta"
@@ -10,6 +12,9 @@ desarrollo: "Medio"
 ferales:
   - "Agua"
   - "Viento"
+religion:
+  - "Panteón de Voreonisi"
+capital: "[[Agonópolis]]"
 problema_vigente: "Un oráculo en venta"
 problema_vigente_texto: "Las ciudades-estado consultan oráculos que los sacerdotes venden al mejor postor, y la fe se ha corrompido."
 problema_inminente: "Terre dello Stretto quiere su flota"
@@ -30,10 +35,6 @@ Los juegos con [[Vinculadores]] son el espectáculo más famoso del continente, 
 - Los juegos se celebran cada cuatro años y las guerras se suspenden mientras duran.
 - Los oráculos hablan en rima, y se rumorea que están pagados por los banqueros de [[Terre dello Stretto]].
 - Los campeones entrenan con Ferales amaestrados que han perdido el apetito por la carne humana.
-
-## Poderes
-- **Ekklesia** («asamblea»). Las asambleas de las ciudades-estado marineras.
-- **Manteion** («oráculo»). Los oráculos y templos de adivinación, algunos corruptos y vendidos al mejor postor.
 
 ## Relaciones
 Rival de las repúblicas de [[Terre dello Stretto]]; sus juegos son un antecedente de la [[Liga Feral]].

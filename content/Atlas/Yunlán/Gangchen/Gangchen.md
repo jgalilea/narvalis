@@ -3,6 +3,8 @@ tipo: "región"
 description: "Monasterios-fortaleza y peregrinación a la cumbre. Las órdenes contemplativas enseñan el Vínculo como disciplina: las mejores escuelas de Vinculadores de Yunlán."
 continente: "[[Yunlán]]"
 idioma_real: "Tibetano"
+clima: "Macizo occidental con nieve perpetua y altiplanos fríos y secos"
+recursos: "Sal, oro, jade, plantas medicinales; de aquí nacen los ríos del oeste"
 poblacion: 4000000
 gobierno: "Poder sagrado o armado"
 postura: "Ferales (monástica)"
@@ -10,6 +12,9 @@ desarrollo: "Medio"
 ferales:
   - "Tierra"
   - "Viento"
+religion:
+  - "Contemplación de la cumbre"
+capital: "[[Rinchen Dzong]]"
 problema_vigente: "El agua tiene dueño"
 problema_vigente_texto: "Los monasterios abren y cierran las compuertas de los ríos que nacen en el macizo, y Nányuán y Myauktaing los acusan de racionarla."
 problema_inminente: "Los abades se dividen"
@@ -30,10 +35,6 @@ Los monasterios enseñan el Vínculo como una disciplina de meditación: los [[V
 - Al discípulo nuevo se le pide silencio durante un año y que vincule a un Feral antes de poder hablar.
 - En la cumbre hay una cámara con las cenizas de todos los [[Vinculadores]] muertos, y los peregrinos dejan una piedra.
 - Los monasterios se comunican con señales de fuego Feral que se ven a cien kilómetros.
-
-## Poderes
-- **Gönpa** («monasterios»). Los monasterios-fortaleza que controlan los ríos que nacen en el macizo.
-- **Khenpo** («abades»). Los abades que deciden por consenso quién recibe agua y cuándo.
 
 ## Relaciones
 Nacimiento de los ríos que alimentan a [[Nányuán]] y a [[Myauktaing]]; [[Ggurmop]] y Gangchen se disputan peregrinos.

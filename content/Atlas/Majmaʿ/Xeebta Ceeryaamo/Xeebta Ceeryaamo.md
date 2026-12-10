@@ -3,6 +3,8 @@ tipo: "región"
 description: "Clanes de pastores costeros y mercaderes de incienso, con poesía oral y santuarios en los pozos. Las caravanas llevan un fuego sagrado que no puede apagarse en todo el viaje."
 continente: "[[Majmaʿ]]"
 idioma_real: "Somalí"
+clima: "Islas tropicales verdes, con nieblas marinas y viento de monzón; estación seca en el interior"
+recursos: "Incienso, mirra, perlas, pesca, ganado"
 poblacion: 2500000
 gobierno: "Clanes y asambleas"
 postura: "Ferales (tradicional)"
@@ -14,6 +16,9 @@ problema_vigente_texto: "Los clanes dependen de pozos que cada año dan menos, y
 problema_inminente: "Una guerra por un pozo"
 problema_inminente_texto: "Dos clanes disputan el único pozo fiable y ambos tienen aliados entre los mercaderes de incienso."
 estado: "borrador"
+religion:
+  - "Culto de los pozos"
+capital: "[[Ceel-Ceeryaan]]"
 ---
 
 ## Geografía y economía
@@ -29,10 +34,6 @@ Los Ferales de agua habitan los pozos y la costa. Las caravanas llevan un fuego 
 - El fuego de la caravana se alimenta con incienso y lo atiende un niño; si se apaga, la caravana vuelve atrás.
 - Las nieblas se leen como cartas que el mar envía a quien las sabe leer.
 - Un mercader que pierde su incienso pierde también el derecho a que su nombre figure en los pozos.
-
-## Poderes
-- **Xeer** («ley de los clanes»). El derecho consuetudinario que rige a los clanes pastores y mercaderes.
-- **Guurti** («consejo de ancianos»). Los ancianos que juzgan según el Xeer y deciden quién usa cada pozo.
 
 ## Relaciones
 Ruta de las especias con Yunlán; vecina de [[Bilād al-Wasaṭ]].

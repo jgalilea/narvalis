@@ -3,6 +3,8 @@ tipo: "región"
 description: "Asambleas de caudillos sin rey y relatos heroicos, con culto a las fuerzas del fuego y del hielo. Los caudillos pagan a mercenarios con Placas Ferales y se niegan a aceptar al Ordnung."
 continente: "[[Notia]]"
 idioma_real: "Islandés"
+clima: "Meseta polar con ventisca y nieve casi todo el año"
+recursos: "Hielo, hierro, azufre, ovejas resistentes, aguas termales"
 poblacion: 500000
 gobierno: "Clanes y asambleas"
 postura: "Ferales (tradicional)"
@@ -11,6 +13,9 @@ ferales:
   - "Fuego"
   - "Agua (hielo)"
   - "Tierra (placas)"
+religion:
+  - "Culto a las fuerzas del fuego y del hielo"
+capital: "[[Hellisborg]]"
 problema_vigente: "Los caudillos combaten por dinero"
 problema_vigente_texto: "Venden mercenarios a Bogenland y combaten en la Guerra de los Santuarios contra los suyos, y las asambleas ya no saben qué es lealtad."
 problema_inminente: "Una asamblea rompe con Bogenland"
@@ -31,11 +36,6 @@ Aquí se cazan Ferales de placas y los caudillos pagan con ellas a los mercenari
 - Un caudillo puede perder el cargo en cualquier momento si pierde una apuesta con la asamblea.
 - Los poemas heroicos se recitan en cuevas para que el eco los repita.
 - Los mercenarios que salen de aquí llevan en el escudo el nombre del caudillo y no el del que los paga.
-
-## Poderes
-- **Suðurþing** («asamblea del sur»). La asamblea de todos los caudillos, sin rey; se reúne una vez al año y casi nunca llega a un acuerdo.
-- **Eldgoðar** («caudillos del fuego»). Caudillos que venden mercenarios a Bogenland y viven de ello.
-- **Ísgoðar** («caudillos del hielo»). Caudillos que defienden los santuarios y quieren romper con Bogenland.
 
 ## Relaciones
 Enemiga del [[Die Ordnung|Ordnung]]; vende mercenarios a [[Bogenland]] y combate en la [[Guerra de los Santuarios]].

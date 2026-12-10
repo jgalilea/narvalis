@@ -1,0 +1,46 @@
+filters:
+  and:
+    - tipo == "conflicto"
+    - not:
+        - file.inFolder("90_Sistema")
+formulas:
+  anios: 'if(inicio, if(fin, inicio.toString() + "–" + fin.toString(), "desde " + inicio.toString()), "—")'
+properties:
+  file.name:
+    displayName: Conflicto
+  formula.anios:
+    displayName: Años (A.F.)
+  bandos:
+    displayName: Bandos
+  situacion:
+    displayName: Situación
+  description:
+    displayName: Qué es
+views:
+  - type: table
+    name: Todos
+    order:
+      - file.name
+      - formula.anios
+      - bandos
+      - situacion
+      - description
+    sort:
+      - property: inicio
+        direction: ASC
+  - type: table
+    name: Regionales
+    filters:
+      and:
+        - or:
+          - file.inFolder(this.file.folder)
+          - this.file.ext == "base"
+    order:
+      - file.name
+      - formula.anios
+      - bandos
+      - situacion
+      - description
+    sort:
+      - property: inicio
+        direction: ASC

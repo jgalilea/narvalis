@@ -3,12 +3,18 @@ tipo: "región"
 description: "Islas-mercado con sacerdotes del mar y cultos a las corrientes. El principal mercado de Ferales de agua y de barcos del oeste."
 continente: "[[Dunhu]]"
 idioma_real: "Kimbundu"
+clima: "Islas tropicales a subtropicales, aire húmedo y salino"
+recursos: "Pesca, sal, coco, tráfico marítimo"
 poblacion: 3000000
 gobierno: "Ciudades-estado"
 postura: "Ferales"
 desarrollo: "Medio"
 ferales:
   - "Agua"
+capital: "[[Kimbanda]]"
+religion:
+  - "[[El Mauri]]"
+  - "Cultos de las corrientes"
 problema_vigente: "El mercado de Ferales atrae enemigos"
 problema_vigente_texto: "El mercado de Ferales es la mayor fuente de ingresos y la que más enemigos atrae, desde el Ordnung hasta los kaitiaki."
 problema_inminente: "Un bloqueo naval"
@@ -32,10 +38,6 @@ El [[El Mauri|Mauri]] se difunde por los mercados de Kalunga entre los navegante
 - Cada isla es mercado de un género: una vende barcos, otra sal, otra Ferales.
 - Los mercaderes se despiden con «que la corriente te devuelva», porque no esperan volver.
 - La mayor subasta del año se celebra de noche, a la luz de las lámparas de aceite.
-
-## Poderes
-- **Casas del Mercado**. Las casas mercantiles que controlan las islas-mercado y el tráfico de Ferales.
-- **Sacerdotes del Mar**. Los sacerdotes que leen las corrientes y bendicen los barcos.
 
 ## Relaciones
 Rival de [[Nzadimbu]] por el comercio; los navegantes de [[Veivanua]] cruzan el estrecho para comprar y vender en sus islas.

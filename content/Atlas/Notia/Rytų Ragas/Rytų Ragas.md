@@ -3,12 +3,17 @@ tipo: "región"
 description: "Tribus conservadoras con religión antigua de fuegos y arboledas sagradas. Santuario de Ferales frente a la presión del Ordnung y de Vostochnaya Ravnina."
 continente: "[[Notia]]"
 idioma_real: "Lituano"
+clima: "Subpolar a polar, península de roca y hielo"
+recursos: "Pesca, ámbar, miel, pieles"
 poblacion: 3000000
 gobierno: "Clanes y asambleas"
 postura: "Ferales (tradicional)"
 desarrollo: "Bajo"
 ferales:
   - "Físicos"
+religion:
+  - "Culto antiguo de fuegos y arboledas"
+capital: "[[Šventažuolis]]"
 problema_vigente: "Resisten con fuego y hacha"
 problema_vigente_texto: "Cada primavera llegan los Ordenshüter, y cada primavera las tribus los rechazan, pero ya no quedan arboledas intactas."
 problema_inminente: "Pólvora en la frontera"
@@ -32,10 +37,6 @@ La [[Die Ordnung|Ordnung]] la presiona sin éxito: es una de las pocas regiones 
 - Cada arboleda tiene un guardián Feral que no puede ser cazado.
 - Las tribus encienden grandes hogueras en el solsticio para recordar a los dioses antiguos.
 - Un forastero que entra en una arboleda sin permiso es adoptado por la tribu, y no se le deja marchar.
-
-## Poderes
-- **Šventoji Giria** («la arboleda sagrada»). Confederación de tribus que defienden las arboledas y sus Ferales guardianes.
-- **Ąžuolų Gentis** («tribu de los robles»). La tribu más grande, que lidera la resistencia armada contra los Ordenshüter.
 
 ## Relaciones
 Frontera religiosa con [[Vostochnaya Ravnina]] y frente principal de la [[Guerra de los Santuarios]].

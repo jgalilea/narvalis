@@ -3,12 +3,17 @@ tipo: "región"
 description: "Grandes reinos agrarios rivales y ejércitos de Ferales físicos. Examen de funcionarios y filosofía de orden: los reinos compiten entre sí en todo."
 continente: "[[Yunlán]]"
 idioma_real: "Mandarín"
+clima: "Seco: llanuras de regadío al norte, estepa y desierto ([[Hànhǎi]]) al sur"
+recursos: "Trigo, mijo, ganado, caballos, hierro, carbón"
 poblacion: 55000000
 gobierno: "Estado unificado"
 postura: "Ferales (regulada)"
 desarrollo: "Muy alto"
 ferales:
   - "Físicos"
+religion:
+  - "Culto de los antepasados y filosofía del orden"
+capital: "[[Chénjīng]]"
 problema_vigente: "La corte duda entre grano y ejército"
 problema_vigente_texto: "El examen de funcionarios se ha corrompido y el ejército más grande de Yunlán cuesta más de lo que el grano permite."
 problema_inminente: "¿Comprar pólvora?"
@@ -29,10 +34,6 @@ Es la mayor concentración de Ferales físicos del mundo: arados, norias, graner
 - Cada reino se declara el único heredero de un antiguo emperador, y todos celebran su coronación el mismo día.
 - Los ejércitos desfilan una vez al año ante el rey con los Ferales pintados con los colores del reino.
 - Las familias reservan un asiento vacío en el banquete para los antepasados y los Ferales muertos.
-
-## Poderes
-- **Nánguó** («el reino del sur»). El estado unificado de la región: un imperio de burocracia y examen, gobernado por la corte y por un emperador sin rostro público. Mantiene la Muralla del Cuello ([[Frontera del Cuello]]).
-- **Shāzhōu Bāng** («la cofradía de los barcos de arena»). El gremio de pilotos de [[Arenavíos]], que conoce las corrientes del [[Hànhǎi]] y cobra por sus pasos desde la ciudad-puerto de Shāguān. La corte le da la patente y lo vigila, porque sin él no llegan los suministros a la frontera.
 
 ## Relaciones
 Rivaliza con [[Sykaon]] por el grano y el agua, depende de los ríos de [[Gangchen]], compra placas a [[Ggurmop]] y es la primera fuerza militar de Yunlán. Mantiene la Muralla del Cuello en tierras de [[Waanhói]] ([[Frontera del Cuello]]).

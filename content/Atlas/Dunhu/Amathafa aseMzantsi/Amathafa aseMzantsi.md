@@ -3,12 +3,17 @@ tipo: "región"
 description: "Clanes federados de pastores guerreros en regimientos de jóvenes. Cada cierto tiempo, en una fiesta, un soldado puede desafiar a puñetazos a un superior sin represalias."
 continente: "[[Dunhu]]"
 idioma_real: "Xhosa"
+clima: "Templado fresco, praderas con lluvias de invierno; una isla nevada al sur"
+recursos: "Ganado, trigo, lana, hierro"
 poblacion: 6000000
 gobierno: "Clanes y asambleas"
 postura: "Ferales (guerrera)"
 desarrollo: "Medio"
 ferales:
   - "Físicos"
+capital: "[[Isibaya]]"
+religion:
+  - "Culto a los antepasados"
 problema_vigente: "Los regimientos de jóvenes piden gloria"
 problema_vigente_texto: "Los jóvenes guerreros presionan a los ancianos para hacer la guerra a Amabhaya, y la paz dura cada vez menos."
 problema_inminente: "Una guerra con Amabhaya"
@@ -30,9 +35,5 @@ Los Ferales físicos pastorean el ganado y marchan con los regimientos, y cada r
 - Las ofensas se saldan con ganado, y un robo de ganado puede provocar una guerra de clanes.
 - Los regimientos se reconocen por el color de su manto, y está prohibido mezclarlos.
 
-## Poderes
-- **iNkundla** («la asamblea»). La asamblea de jefes de clan, que decide la guerra y la paz y se reúne bajo un árbol.
-- **amajita** («los jóvenes»). Regimientos de jóvenes guerreros que presionan a los ancianos para hacer la guerra a Amabhaya.
-
 ## Relaciones
-Rival de [[Amabhaya aseNingizimu]] (ver [[Conflictos regionales]]), con quien comparte parentesco.
+Rival de [[Amabhaya aseNingizimu]] (ver [[Guerra de los Regimientos]]), con quien comparte parentesco.

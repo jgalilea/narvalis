@@ -3,6 +3,8 @@ tipo: "región"
 description: "Sultanatos-puerto y talasocracias, con cortes cosmopolitas y santuarios en los estrechos. La región más abierta a la Mecánica Antigua: sus flotas compran cañones a Majmaʿ."
 continente: "[[Moananui]]"
 idioma_real: "Malayo"
+clima: "Mitad oeste de la gran isla del este: costas subtropicales húmedas, interior seco, estrechos"
+recursos: "Especias, pimienta, estaño, arroz, puertos"
 poblacion: 7000000
 gobierno: "Ciudades-estado"
 postura: "Mixta"
@@ -10,6 +12,9 @@ desarrollo: "Alto"
 ferales:
   - "Agua"
   - "Viento"
+capital: "[[Kota Penyu]]"
+religion:
+  - "[[El Mīzān]]"
 problema_vigente: "Los sultanatos venden a todos"
 problema_vigente_texto: "Las talasocracias ganan oro vendiendo a Ferales y a Mecánica Antigua; cada sultán tiene su proveedor."
 problema_inminente: "Una guerra por los estrechos"
@@ -30,10 +35,6 @@ Sultanatos-puerto y talasocracias con cortes cosmopolitas y santuarios en los es
 - Los faros de los estrechos tienen ojos pintados porque se cree que ven a los barcos.
 - Una cofradía de cartógrafos vende mapas falsos a las flotas enemigas.
 - Los sultanes se reciben con un banquete en el que cada plato representa un estrecho.
-
-## Poderes
-- **Kesultanan Fajar** («sultanato del alba»). El sultanato mayor de la costa, de corte cosmopolita.
-- **Kesultanan Selat** («sultanato del estrecho»). El sultanato que cobra el paso de los estrechos y compite con el anterior.
 
 ## Relaciones
 Rival de [[Kapulohan]] y socia de Majmaʿ; comparte isla con [[Mauna Wanaʻao]], separada por la cresta de los volcanes.

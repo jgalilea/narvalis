@@ -33,7 +33,7 @@ Toda fecha importante se anota aquí, con su explicación.
 | 160 | Se funda el [[Hālau Puʻuhonua]] | La escuela de los kaitiaki del Mauri. |
 | 164 | El primer arenavío cruza el [[Hànhǎi]] | Un Vinculador de Nányuán y su Feral de viento fluidizan la arena y cruzan el desierto en semanas; nace la Shāzhōu Bāng, la cofradía de pilotos. |
 | 175 | Se funda el [[Lungta Gönpa]] | El monasterio-escuela de Simbiontes de Gangchen. |
-| 190 | Incursiones de la Marca | Tras una sequía, [[Keleti Puszta]] asalta por primera vez [[Rajamaa]] en busca de ganado; desde entonces es costumbre ([[Conflictos regionales]]). |
+| 190 | [[Incursiones de la Marca]] | Tras una sequía, [[Keleti Puszta]] asalta por primera vez [[Rajamaa]] en busca de ganado; desde entonces es costumbre. |
 | 199 | Se inventa el [[Sarcófago Feral]] | En Nányuán, para proteger a los Vinculadores de los ejércitos mientras están en trance. |
 | 204 | Muralla del Cuello | [[Nányuán]] levanta una muralla en el istmo que une Yunlán con Moananui, en el extremo este de [[Waanhói]], frente a [[Whenuatonga]] y [[Pesisir Isuk]] ([[Frontera del Cuello]]). |
 | 209 | Se funda el [[Archivio dell'Ingegno]] | La Ordnung y la banca de [[Terre dello Stretto]] reúnen los textos que sobrevivieron al Colapso. |
@@ -45,11 +45,12 @@ Toda fecha importante se anota aquí, con su explicación.
 | 293 | Nace el [[Mizqal]] | Los medidores del Mīzān fijan el peso de una moneda de plata que se acepta en casi todo el mundo ([[Monedas]]). |
 | 298 | Nace el [[Sabir]] | Los medidores fijan por escrito la lengua común del comercio, con la que redactan los contratos y las licencias del Mīzān. |
 | 306–466 | **Normalización** | Vivir con Ferales es lo natural; las regiones se reparten en posturas estables ([[Posturas ante los Ferales]]). |
-| 330 | El Banquete de Obsidiana | La corte de Pesisir Isuk invita a los jefes de [[Tqalaq]] a sellar una alianza y los envenena a todos. Tqalaq no lo perdona. |
-| 389 | Mercenarios de Suðurheiðar | Los caudillos de [[Suðurheiðar]] empiezan a vender sus guerreros a Bogenland, y la frontera con la Ordnung se vuelve un negocio. |
+| 330 | El Banquete de Obsidiana ([[Odio de las Cumbres]]) | La corte de Pesisir Isuk invita a los jefes de [[Tqalaq]] a sellar una alianza y los envenena a todos. Tqalaq no lo perdona. |
+| 389 | Mercenarios de Suðurheiðar | Los caudillos de [[Suðurheiðar]] empiezan a vender sus guerreros a Bogenland, y la frontera con la Ordnung se vuelve un negocio ([[Guerra de los Caudillos]]). |
 | 411 | La Gran Incursión | Keleti Puszta llega a las puertas de la capital de Rajamaa, que responde levantando muros y comprando placas a [[Vörkar]]. |
 | 431 | Batalla de las Dos Aguas | Pesisir Isuk inunda un valle de lagos al norte del Cuello con Ferales de agua, protegidos en sarcófagos, y detiene a un ejército de Nányuán. |
-| 441 | Guerra de los Regimientos | [[Amabhaya aseNingizimu]] y [[Amathafa aseMzantsi]] se enfrentan por un robo de rebaños en la frontera y por la corona de los regimientos. |
+| 441 | [[Guerra de los Regimientos]] | [[Amabhaya aseNingizimu]] y [[Amathafa aseMzantsi]] se enfrentan por un robo de rebaños en la frontera y por la corona de los regimientos. |
+| 452 | Quema del campamento de mercenarios | Los Ísgoðar de [[Suðurheiðar]] queman un campamento de mercenarios de vuelta de una campaña: primera sangre entre caudillos ([[Guerra de los Caudillos]]). |
 | 467 | **Recuperación** | Los sabios del Archivio y la banca de Terre dello Stretto empiezan a reconstruir la Mecánica Antigua desde los textos. |
 | 468 | Primer molino «nuevo» | Un molino de la Mecánica Antigua vuelve a funcionar en Bogenland. |
 | 470 | La Tregua del Cuello | Nányuán y los reinos de Moananui del Cuello (Pesisir Isuk y Whenuatonga) acuerdan una tregua, aún vigente aunque rota con frecuencia. |
@@ -62,7 +63,9 @@ Toda fecha importante se anota aquí, con su explicación.
 | 503 | Batalla de los Estrechos | Los marineros de Tigelt hunden nueve galeras de Gżira, pero los cañones destruyen sus sarcófagos y casi todos sus Ferales mueren. |
 | 506 | **[[Pacto de la Balanza]]** | Firmado en Dār al-Mīzān por la Ordnung, Terre dello Stretto, [[Rasi Mashariki]] y [[Sai-kháu]]: la pólvora solo se vende con licencia y para cazar Ferales peligrosos, no para guerras entre reinos. El Mauri se niega a firmar ([[La Cuestión de la Pólvora]]). |
 | 507 | Arbitraje del Mīzān | El Mīzān propone un arbitraje en la Guerra de los Estrechos: Gżira acepta y Tigelt lo rechaza. |
+| 509 | Pozos que se secan | Varios pozos de [[Xeebta Ceeryaamo]] dan menos agua y los clanes se disputan los que quedan ([[Guerra de los Pozos]]). |
 | 510 | Contrabando en Waanhói | Se descubre en el puerto de [[Waanhói]] un cargamento de pólvora de contrabando cuyo origen se desconoce. |
+| 514 | El último pozo | Dos clanes del interior de Xeebta Ceeryaamo se disputan abiertamente el último pozo fiable ([[Guerra de los Pozos]]). |
 | 517 | Hoy | Ver [[Estado del mundo]]. |
 
 ## Por qué unos 500 años

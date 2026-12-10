@@ -3,12 +3,17 @@ tipo: "región"
 description: "Jefes sagrados y sacerdotes de los volcanes. La cumbre nevada es la morada de los dioses y la peregrinación al cráter (Cráter del Primer Aliento) es un rito de paso."
 continente: "[[Moananui]]"
 idioma_real: "Hawaiano"
+clima: "Macizo volcánico de la mitad este de la gran isla del este: cumbre nevada en invierno, selva en las laderas"
+recursos: "Basalto, obsidiana, coral, pescado, suelos volcánicos"
 poblacion: 2500000
 gobierno: "Poder sagrado o armado"
 postura: "Ferales (sagrada)"
 desarrollo: "Medio"
 ferales:
   - "Fuego"
+capital: "[[Puʻuhonua]]"
+religion:
+  - "[[El Mauri]]"
 problema_vigente: "Puʻuhonua está al límite"
 problema_vigente_texto: "La ciudad-refugio recibe más Vinculadores y Ferales perseguidos de los que puede alimentar; el Concilio de Kaitiaki discute si cerrar el puerto."
 problema_inminente: "Una expedición contra el cráter"
@@ -32,10 +37,6 @@ Cuna del [[El Mauri|Mauri]]: sus sacerdotes de los volcanes son el centro de la 
 - La peregrinación al cráter se hace descalza y en silencio, y quien habla es devuelto a la costa.
 - Cuando el volcán humea los sacerdotes ayunan, y cuando deja de humear lo celebran.
 - Las terrazas de ceniza dan la mejor fruta de Moananui.
-
-## Poderes
-- **Aliʻi Nui** («jefe supremo»). Los jefes sagrados que descienden de los primeros que subieron al cráter.
-- **Kahuna Pele** («sacerdotes del volcán»). Los sacerdotes que cuidan la peregrinación y las ofrendas al volcán.
 
 ## Relaciones
 Recibe peregrinos de todo el continente y es vigilada por los reinos vecinos. Alberga la ciudad-refugio de [[Puʻuhonua]].

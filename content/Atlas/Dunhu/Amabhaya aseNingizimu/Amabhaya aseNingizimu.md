@@ -3,12 +3,17 @@ tipo: "región"
 description: "Reino centralizado con rey ritual y ejércitos de regimientos. El mayor ejército de Ferales físicos de Dunhu; rival de las Amathafa y de la meseta."
 continente: "[[Dunhu]]"
 idioma_real: "Zulú"
+clima: "Templado húmedo con bahías y vientos fríos del sur"
+recursos: "Pesca, hierro, ganado, sal"
 poblacion: 7000000
 gobierno: "Estado unificado"
 postura: "Ferales (militar)"
 desarrollo: "Medio-alto"
 ferales:
   - "Físicos"
+capital: "[[Ibhayakhulu]]"
+religion:
+  - "Culto al rey ritual"
 problema_vigente: "Un rey ritual que debe mantener su reino"
 problema_vigente_texto: "El rey sostiene un poder sagrado y las promesas de victoria son su único apoyo; cada derrota lo debilita."
 problema_inminente: "Un general quiere el trono"
@@ -30,9 +35,5 @@ El mayor ejército de Ferales físicos de Dunhu: los regimientos incluyen a [[Vi
 - El rey no puede ser herido y por eso lo cargan en litera, y los generales discuten quién carga con él.
 - Cada bahía tiene un fuerte con un Feral emblema que da nombre a la bahía.
 
-## Poderes
-- **uMbuso waseNingizimu** («el reino del sur»). Un reino centralizado con un rey ritual (iNkosi), que se sostiene en sus victorias.
-- **amabutho** («regimientos»). Los regimientos de guerreros, que obedecen a un jefe militar con ambiciones.
-
 ## Relaciones
-Rival de [[Amathafa aseMzantsi]] en la Guerra de los Regimientos (ver [[Conflictos regionales]]) y de la meseta de [[Pamusoro]].
+Rival de [[Amathafa aseMzantsi]] en la Guerra de los Regimientos (ver [[Guerra de los Regimientos]]) y de la meseta de [[Pamusoro]].

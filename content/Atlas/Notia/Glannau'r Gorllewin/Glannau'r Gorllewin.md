@@ -3,12 +3,17 @@ tipo: "región"
 description: "Clanes de valle y costa, con bardos y poesía ritual y santuarios en fuentes y lagos. Los bardos guardan las leyendas de Ferales y la región oscila entre la Ordnung y los clanes."
 continente: "[[Notia]]"
 idioma_real: "Galés"
+clima: "Archipiélago frío y aislado de fiordos y lagunas, inviernos largos"
+recursos: "Pesca, madera, hierro de pantano"
 poblacion: 2500000
 gobierno: "Clanes y asambleas"
 postura: "Mixta"
 desarrollo: "Medio-bajo"
 ferales:
   - "Agua"
+religion:
+  - "Culto a las fuentes y los guardianes Ferales"
+capital: "[[Caer Ffynnon]]"
 problema_vigente: "Entre la Ordnung y los clanes"
 problema_vigente_texto: "Los clanes de costa y valle discuten si aceptar un clérigo de Bogenland o mantener a sus bardos."
 problema_inminente: "Un bardo canta la verdad"
@@ -29,10 +34,6 @@ Los Ferales de agua habitan las lagunas y cada fuente tiene un guardián Feral. 
 - Cada pueblo tiene una «fuente de los deseos» que exige una ofrenda.
 - Los fiordos se cruzan con puentes de cuerda que se queman al final de cada invierno.
 - Un bardo puede ser contratado para olvidar una deuda: recita los hechos de otro modo hasta que todos lo creen.
-
-## Poderes
-- **Llys** («corte»). Las cortes de los clanes de valle y costa.
-- **Beirdd** («bardos»). Los bardos, que guardan las leyendas de Ferales y las canciones de la resistencia.
 
 ## Relaciones
 Dividida entre la [[Die Ordnung|Ordnung]] ([[Bogenland]]) y los clanes del sur ([[Suðurheiðar]]), aunque los dos quedan lejos, al otro lado del mar. Sus pescadores tratan más con [[Amabhaya aseNingizimu]] y [[Visiwa Mashiriki]], en Dunhu.

@@ -3,6 +3,8 @@ tipo: "región"
 description: "Pastores nómadas de renos y ascetas del hielo. Cruzar la meseta exige ritos: los Ferales de hielo se consideran guardianes, y pasar sin permiso es un sacrilegio."
 continente: "[[Pohjola]]"
 idioma_real: "Nenets"
+clima: "Franja de glaciares y nieve perpetua en la costa polar, vientos polares; casi despoblada"
+recursos: "Hielo, caza de animales de pelaje"
 poblacion: 100000
 gobierno: "Clanes y asambleas"
 postura: "Ferales (espiritual)"
@@ -10,6 +12,9 @@ desarrollo: "Bajo"
 ferales:
   - "Agua (hielo)"
   - "Físicos"
+religion:
+  - "Culto a los espíritus del hielo"
+capital: "[[Ngarka]]"
 problema_vigente: "Cruzar la meseta cuesta vidas"
 problema_vigente_texto: "Las caravanas que no hacen los ritos de paso despiertan a los Ferales de hielo, y cada invierno hay más desaparecidos."
 problema_inminente: "Algo despierta bajo el hielo"
@@ -30,10 +35,6 @@ Los Ferales de hielo y los físicos de pelaje espeso son guardianes: vincularlos
 - Los ascetas se dejan enterrar en cuevas de hielo con comida para un año y salen «renacidos» con otro nombre.
 - Los caminos se marcan con huesos de reno clavados en el hielo: quien encuentra uno sin marcas sabe que alguien se perdió.
 - Cuentan que bajo el hielo duerme un Feral tan grande que la meseta se mueve cuando respira.
-
-## Poderes
-- **Los Renacidos**. Ascetas que se entierran un año en el hielo y salen con otro nombre; nadie sabe cuántos son.
-- **Pastores de la Meseta**. Nómadas de renos que guían las caravanas por los ritos del paso.
 
 ## Relaciones
 Cubre el norte de [[Vörkar]] y de [[Urtyl]]. Los caminos de invierno que unen el oeste y el este del continente por el hielo, más llanos que los pasos de la cordillera, la cruzan, y los caravaneros pagan peaje en ofrendas a los ascetas.

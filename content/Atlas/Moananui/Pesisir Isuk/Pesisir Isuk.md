@@ -3,6 +3,8 @@ tipo: "región"
 description: "Reinos agrarios con cortes refinadas y lenguaje de cortesía por niveles. Pequeños reyes se creen herederos del mundo aunque dependen de Yunlán para comerciar."
 continente: "[[Moananui]]"
 idioma_real: "Javanés"
+clima: "Tropical húmedo a subtropical, costas bajas y lagos; cruza el borde del mapa hasta el norte del Cuello"
+recursos: "Arroz, pescado, especias, textiles"
 poblacion: 8000000
 gobierno: "Reinos y principados"
 postura: "Ferales"
@@ -10,6 +12,9 @@ desarrollo: "Alto"
 ferales:
   - "Físicos"
   - "Agua"
+capital: "[[Tirtamandala]]"
+religion:
+  - "Culto a los antepasados y al maná de las cortes"
 problema_vigente: "Una frontera que nunca descansa"
 problema_vigente_texto: "Las cortes gastan lo que no tienen en defender el Cuello, y la corrupción se cuela en cada guarnición."
 problema_inminente: "Nányuán podría comprar pólvora"
@@ -30,10 +35,6 @@ Los Ferales físicos y de agua labran la tierra y drenan los lagos, y en la fron
 - Los reyes se hacen llamar «emperadores del mundo» aunque su reino cabe en una tarde a caballo.
 - Los ritos de cosecha incluyen una danza en la que los Ferales de agua imitan a los bailarines.
 - Los cortesanos llevan un abanico con una frase grabada que indica a qué nivel de cortesía hablan.
-
-## Poderes
-- **Sawahmulya** («campo de arroz noble»). Reino agrario del interior, de corte refinada, que paga la defensa del Cuello frente a la Muralla de Yunlán.
-- **Surya Wetan** («sol del este»). Reino de la costa de los amaneceres, más abierto al comercio, que recela de la corte del interior.
 
 ## Relaciones
 Vecina terrestre de Yunlán por el norte del Cuello ([[Yenkwa]] y [[Waanhói]]), con fricción constante en la [[Frontera del Cuello]], cuya defensa comparte con [[Whenuatonga]]; [[Tqalaq]] la odia.

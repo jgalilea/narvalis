@@ -16,13 +16,7 @@ Narvalis no se divide en países: cada región es una unidad geográfica y cultu
 - **Poder sagrado o armado:** gobiernan el clero, los monasterios o una orden de caballeros.
 
 ## Qué región es de qué tipo
-| Tipo | Regiones |
-|---|---|
-| **Estado unificado** | [[Nányuán]], [[Sykaon]], [[Tanimaitso]], [[Pamusoro]], [[Nzadimbu]], [[Amabhaya aseNingizimu]], [[Haykager]] |
-| **Reinos y principados** | [[Rajamaa]], [[Myauktaing]], [[Pesisir Isuk]], [[Kapulohan]], [[Visiwa Mashiriki]], [[Bogenland]], [[Na hOileáin Láir]], [[Vostochnaya Ravnina]] |
-| **Ciudades-estado** | [[Koidusaared]], [[Sai-kháu]], [[Yenkwa]], [[Waanhói]], [[Pantai Fajar]], [[Rasi Mashariki]], [[Kalunga]], [[Voreonisi]], [[Terre dello Stretto]], [[Bilād al-Wasaṭ]], [[Ƙasar Rini]] |
-| **Clanes y asambleas** | [[Vörkar]], [[Serya]], [[Mearragáddi]], [[Keleti Puszta]], [[Urtyl]], [[Tyaba]], [[Sāriz]], [[Ggurmop]], [[Tqalaq]], [[Whenuatonga]], [[Ebale na Zamba]], [[Amathafa aseMzantsi]], [[Suðurheiðar]], [[Glannau'r Gorllewin]], [[Rytų Ragas]], [[Ísoyggjar]], [[Xeebta Ceeryaamo]], [[Tigelt Meẓẓiyen]] |
-| **Poder sagrado o armado** | [[Gangchen]], [[Veivanua]], [[Mauna Wanaʻao]], [[Gżira tal-Qamar]] |
+![[Regiones.base#Por gobierno]]
 
 ## ☱Cómo usarlo al jugar
 - En una región de **estado unificado**, el estado es un personaje: tiene un gobernante y un problema.

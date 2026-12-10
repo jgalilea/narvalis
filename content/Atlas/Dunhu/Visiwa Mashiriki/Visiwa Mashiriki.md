@@ -3,6 +3,8 @@ tipo: "región"
 description: "Sultanatos-isla de mercaderes y navegantes, con islas volcánicas. Venden clavo y vainilla, y los Ferales de fuego se vigilan de cerca por el riesgo en los puertos."
 continente: "[[Dunhu]]"
 idioma_real: "Comorano"
+clima: "Islas subtropicales a templadas, de origen volcánico"
+recursos: "Clavo, vainilla, coral, pescado"
 poblacion: 2000000
 gobierno: "Reinos y principados"
 postura: "Ferales (comercial)"
@@ -10,6 +12,9 @@ desarrollo: "Medio"
 ferales:
   - "Fuego"
   - "Agua"
+capital: "[[Mdji Moho]]"
+religion:
+  - "Ritos de las islas"
 problema_vigente: "El clavo se paga en pólvora"
 problema_vigente_texto: "Los sultanes quieren pólvora a cambio de especias, y los mercaderes les ofrecen tratos que no entienden."
 problema_inminente: "Una isla se pasa a la Ordnung"
@@ -30,10 +35,6 @@ Ferales de fuego y de agua, vigilados por el riesgo en los puertos; los volcanes
 - Los sultanes se reparten el clavo con un sorteo anual y el perdedor debe regalar una isla.
 - Las islas anuncian con humo de colores si hay peste o fiesta.
 - La mejor vainilla se seca con calor de Feral y se paga a peso de plata.
-
-## Poderes
-- **Sultanato del Clavo**. Isla-sultanato rico en clavo, que dirige el comercio de especias.
-- **Sultanato de la Vainilla**. Isla-sultanato rival, de navegantes y coral.
 
 ## Relaciones
 Comercia con Majmaʿ y con [[Rasi Mashariki]].

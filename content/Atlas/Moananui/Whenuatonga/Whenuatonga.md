@@ -3,6 +3,8 @@ tipo: "región"
 description: "Confederaciones de linajes guerreros y escultores de madera. Los Ferales son tabú y el vínculo es hereditario por linaje: solo los de sangre noble se vinculan."
 continente: "[[Moananui]]"
 idioma_real: "Maorí"
+clima: "Interior seco de colinas y costa sur templada y húmeda; llega hasta el Cuello"
+recursos: "Madera, fibras, pesca, piedra verde, aves, ganado"
 poblacion: 3000000
 gobierno: "Clanes y asambleas"
 postura: "Ferales (guerrera)"
@@ -10,6 +12,9 @@ desarrollo: "Medio"
 ferales:
   - "Físicos"
   - "Agua"
+capital: "[[Te Pā Tūpuna]]"
+religion:
+  - "[[El Mauri]]"
 problema_vigente: "Los linajes cobran deudas de sangre"
 problema_vigente_texto: "Los tabúes hereditarios hacen que una ofensa de hace tres generaciones se pague con una vida hoy."
 problema_inminente: "Un linaje busca aliados exteriores"
@@ -33,10 +38,6 @@ El culto a los linajes se mezcla con el [[El Mauri|Mauri]], y los jefes se consi
 - Los duelos rituales empiezan con danzas de guerra, y quien se asusta pierde el rango.
 - La piedra verde se obtiene de un solo río y nadie puede sacarla sin permiso del jefe.
 - Los tabúes se anotan en cuerdas anudadas que cada linaje guarda.
-
-## Poderes
-- **Iwi** («tribus»). Las confederaciones de linajes guerreros que gobiernan la región.
-- **Rangatira** («jefes»). Los jefes de cada linaje, con tabúes heredados que pueden llevar a una vendetta.
 
 ## Relaciones
 Guarda la mayor parte de la [[Frontera del Cuello]] frente a [[Waanhói]], junto a [[Pesisir Isuk]], que paga buena parte de su defensa. Mantiene lazos de linaje con [[Tanimaitso]] y [[Veivanua]].

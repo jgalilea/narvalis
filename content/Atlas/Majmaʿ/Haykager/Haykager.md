@@ -3,6 +3,8 @@ tipo: "región"
 description: "Reino de altura aislado, con clero-escribas, escritura y calendario propios y templos en el borde del cráter. Los Ferales de fuego del cráter son sagrados, y no comercia con la Mecánica Antigua."
 continente: "[[Majmaʿ]]"
 idioma_real: "Amhárico"
+clima: "Isla subtropical con un macizo volcánico antiguo en el centro, lluvias de verano y lago de cráter"
+recursos: "Sal, obsidiana, café silvestre, miel, ganado"
 poblacion: 2500000
 gobierno: "Estado unificado"
 postura: "Ferales (sagrada)"
@@ -14,6 +16,9 @@ problema_vigente_texto: "Los escribas del cráter conservan una escritura y un c
 problema_inminente: "Visitantes con una oferta"
 problema_inminente_texto: "Delegaciones del Mīzān y de la Ordnung llegan a pedir los textos de los templos; los clérigos temen el precio."
 estado: "borrador"
+religion:
+  - "Culto del lago y del fuego del cráter"
+capital: "[[Debre Hayk]]"
 ---
 
 ## Geografía y economía
@@ -29,10 +34,6 @@ Los Ferales de fuego del cráter son sagrados y los escribas los alimentan. El r
 - El lago del cráter se considera una puerta, y quien se asoma no puede decir una mentira durante un año.
 - La escritura propia solo se enseña a los escribas y está prohibido traducirla.
 - Los templos se construyen con obsidiana negra y se dice que no proyectan sombra.
-
-## Poderes
-- **Negus** («el rey»). El rey del reino de altura, que gobierna con el clero-escriba.
-- **Debtera** («escribas del templo»). Los escribas que conservan la escritura y el calendario propios.
 
 ## Relaciones
 Aislada; comercia miel y sal con [[Xeebta Ceeryaamo]].

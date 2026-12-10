@@ -3,6 +3,8 @@ tipo: "región"
 description: "Ciudades-valle de artesanos y escribas. Usa Ferales de fuego en los hornos de porcelana, pero sus bibliotecas gremiales guardan manuales de Mecánica Antigua: es el primer sitio de Yunlán donde se estudia."
 continente: "[[Yunlán]]"
 idioma_real: "Newar"
+clima: "Costa noreste verde y cuencas altas templadas, casi sin estaciones"
+recursos: "Seda, porcelana, papel, arroz de altura"
 poblacion: 10000000
 gobierno: "Ciudades-estado"
 postura: "Mixta"
@@ -10,6 +12,9 @@ desarrollo: "Alto"
 ferales:
   - "Fuego"
   - "Físicos"
+religion:
+  - "Calendarios rituales de los gremios"
+capital: "[[Yalakhu]]"
 problema_vigente: "Textos que no deberían circular"
 problema_vigente_texto: "Los escribas copian libros llegados por los puertos con descripciones de máquinas antiguas; los gremios los discuten en secreto."
 problema_inminente: "La Ordnung envía misioneros"
@@ -30,10 +35,6 @@ Los Ferales de fuego mantienen los hornos de porcelana y papel y los gremios los
 - Cada gremio tiene un libro de recetas secretas que se copia a mano y que solo el maestro puede leer.
 - El papel se hace con corteza y con un Feral de agua que lo mantiene húmedo, y el pliego más fino se entrega al templo como ofrenda.
 - En la fiesta de las linternas, los escribas sueltan lámparas de papel con los nombres de los libros perdidos.
-
-## Poderes
-- **Valle del Papel**. Ciudad-valle de escribas y gremios del papel, que copian los textos que llegan.
-- **Valle de la Seda**. Ciudad-valle de tejedores de seda, con el calendario ritual más estricto.
 
 ## Relaciones
 Comercia con todo Yunlán y es la puerta intelectual hacia la [[Mecánica Antigua]] desde [[Waanhói]]. Por el norte del Cuello toca a [[Pesisir Isuk]], y sus valles viven pendientes de la frontera.
